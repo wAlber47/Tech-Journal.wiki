@@ -1,0 +1,1 @@
+1. Select option 2 (“Set interface IP address”) -> which interface? -> no DHCP -> enter IP (for WAN: 10.0.17.167, for LAN: 10.0.5.2) -> subnet mask (24) -> use same gateway for LAN, (10.0.17.2 for WAN) -> no IPv6 -> skip -> no HTTP, (HTTPS preferred).
