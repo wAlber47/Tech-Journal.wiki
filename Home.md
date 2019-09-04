@@ -1,3 +1,3 @@
-Welcome to the Tech-Journal wiki!
+Welcome to my Tech Journal Wiki.
 
-Please you the bar to right to navigate through the pages.
+Please use the bar to right to navigate through the pages.
