@@ -1,0 +1,1 @@
+1. Open your vSphere page, https://vcenter01.cyber.local or use https://viewportal.champlain.edu for remote access.
