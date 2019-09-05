@@ -3,4 +3,4 @@
     1. [DHCP](https://en.wikipedia.org/wiki/Dynamic_Host_Configuration_Protocol)
     1. [Wide Area Network](https://en.wikipedia.org/wiki/Wide_area_network)
 1. Lab #2
-    1. 
+    1. tbd
