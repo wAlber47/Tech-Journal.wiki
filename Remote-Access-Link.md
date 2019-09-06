@@ -1,1 +1,0 @@
-### [View-Portal Link](https://viewportal.champlain.edu/)
