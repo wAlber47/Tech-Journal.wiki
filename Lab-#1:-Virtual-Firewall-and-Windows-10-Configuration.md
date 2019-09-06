@@ -2,6 +2,6 @@ In our first lab of the year, we created a small network on a program called vSp
 
 * [Lab Steps](https://github.com/wAlber47/Tech-Journal/wiki/Lab-%231-Steps)
 
-* [Lab Help](https://github.com/wAlber47/Tech-Journal/wiki/Help)
+* [Lab Help](https://github.com/wAlber47/Tech-Journal/wiki/Lab-%231-Help)
 
 * [Items to Research](https://github.com/wAlber47/Tech-Journal/wiki/Items-to-Research)
