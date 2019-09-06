@@ -1,0 +1,6 @@
+* [Server Manager Settings](https://github.com/wAlber47/Tech-Journal/wiki/Server-Manager-Settings)
+* [Installing the ADDS Role](https://github.com/wAlber47/Tech-Journal/wiki/Installing-the-ADDS-Role)
+* [Promoting the Server](https://github.com/wAlber47/Tech-Journal/wiki/Promoting-the-Server)
+* [Adding a DNS Record](https://github.com/wAlber47/Tech-Journal/wiki/Adding-a-DNS-Record)
+* [Creating Named Domain Users](https://github.com/wAlber47/Tech-Journal/wiki/Creating-Named-Domain-Users)
+* [Adding Users to the Domain](https://github.com/wAlber47/Tech-Journal/wiki/Adding-Users-to-the-Domain)
