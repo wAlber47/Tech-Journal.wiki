@@ -1,1 +1,1 @@
-tbd
+This weeks lab consisted of setting up our Active Directory, our domain, and signing into our Windows 10 workstation with the a user profile that we created. This lab was fairly long but hopefully the steps should be easy to replicate. 
