@@ -7,3 +7,4 @@
     1. williamalber.local (or william.local)
     1. Hostname: dhcp01-williamalber
 1. Make sure to apply your changes before you leave the GUI.
+1. Use the command, 'systemctl restart network'.
