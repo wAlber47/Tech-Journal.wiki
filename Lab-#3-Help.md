@@ -1,0 +1,5 @@
+* [CentOS Login](https://github.com/wAlber47/Tech-Journal/wiki/CentOS-Login)
+* [Changing IP Addressing](https://github.com/wAlber47/Tech-Journal/wiki/Changing-IP-Addressing)
+* [Adding a DNS Record](https://github.com/wAlber47/Tech-Journal/wiki/Adding-a-DNS-Record)
+* [Adding a Privileged User](https://github.com/wAlber47/Tech-Journal/wiki/Adding-a-Privileged-User)
+* [SSH Connection](https://github.com/wAlber47/Tech-Journal/wiki/SSH-Connection)
