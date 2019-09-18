@@ -7,3 +7,7 @@
     1. [Common DNS Records](https://blog.dnsimple.com/2015/04/common-dns-records/)
     1. [Active Directory](https://en.wikipedia.org/wiki/Active_Directory)
     1. [nslookup](https://en.wikipedia.org/wiki/Nslookup)
+1. Lab #3
+    1. [Linux](https://en.wikipedia.org/wiki/Linux)
+    1. [SSH](https://en.wikipedia.org/wiki/Secure_Shell)
+    1. [sudo](https://en.wikipedia.org/wiki/Sudo)
