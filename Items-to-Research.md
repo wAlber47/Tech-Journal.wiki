@@ -1,13 +1,17 @@
-1. Lab #1
+1. Lab #1 - Firewall and Windows 10
     1. [Firewall](https://en.wikipedia.org/wiki/Firewall_(computing))
     1. [DHCP](https://en.wikipedia.org/wiki/Dynamic_Host_Configuration_Protocol)
     1. [Wide Area Network](https://en.wikipedia.org/wiki/Wide_area_network)
-1. Lab #2
+1. Lab #2 - DNS/ADDS
     1. [DNS](https://en.wikipedia.org/wiki/Domain_Name_System)
     1. [Common DNS Records](https://blog.dnsimple.com/2015/04/common-dns-records/)
     1. [Active Directory](https://en.wikipedia.org/wiki/Active_Directory)
     1. [nslookup](https://en.wikipedia.org/wiki/Nslookup)
-1. Lab #3
+1. Lab #3 - Linux
     1. [Linux](https://en.wikipedia.org/wiki/Linux)
     1. [SSH](https://en.wikipedia.org/wiki/Secure_Shell)
     1. [sudo](https://en.wikipedia.org/wiki/Sudo)
+1. Lab #4 - DHCP
+    1. [PuTTY](https://en.wikipedia.org/wiki/PuTTY)
+    1. [grep](https://en.wikipedia.org/wiki/Grep)
+    1. [Wireshark](https://wiki.wireshark.org/)
