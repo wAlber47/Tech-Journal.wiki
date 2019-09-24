@@ -15,3 +15,10 @@
 * [sha1sum](https://en.wikipedia.org/wiki/Sha1sum) - hashes a directory or drive.
     * sha1 is not the only option that can go here, (sha256sum, sha512sum, md5sum, md4sum).
     * Hashes of a drive and the copy of a drive should be identical.
+* [mounting](https://linuxize.com/post/how-to-mount-and-unmount-file-systems-in-linux/)- will mount the disk to allow for changes.
+    * You have to create a folder, which will be known as a mount point.
+    * 'mount /Desktop/mountpoint' - this command will mount the drive to the folder mountpoint.
+    * 'umount /Desktop/mountpoint' - this command will unmount the drive that is mounted in the folder mountpoint.
+    * '-o ro' - will make the disk read only, (extremely important for forensics).
+* [chmod](https://en.wikipedia.org/wiki/Chmod) - allows you to change the permissions of a directory or file.
+    * '-r' - will change the permissions recursively for everything inside the file.
