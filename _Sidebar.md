@@ -6,4 +6,5 @@
     * [Lab #3](https://github.com/wAlber47/Tech-Journal/wiki/Lab-%233:-Linux-Configuration)
     * [Lab #4](https://github.com/wAlber47/Tech-Journal/wiki/Lab-%234:-DHCP)
     * [Assignments](https://github.com/wAlber47/Tech-Journal/wiki/Assignment-Help)
+    * [Lectures](https://github.com/wAlber47/Tech-Journal/wiki/Lectures)
 * [FOR-240-01](https://github.com/wAlber47/Tech-Journal/wiki/FOR-240-01)
