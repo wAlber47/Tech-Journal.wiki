@@ -2,7 +2,7 @@ Have you ever had to manually configure an IP address when connecting to a wifi 
 
 * [Lab Steps](https://github.com/wAlber47/Tech-Journal/wiki/Lab-%234-Steps)
 
-*
+* [Lab Help](https://github.com/wAlber47/Tech-Journal/wiki/Lab-%234-Help)
 
 * [Items to Research](https://github.com/wAlber47/Tech-Journal/wiki/Items-to-Research)
 
