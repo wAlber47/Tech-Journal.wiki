@@ -12,6 +12,7 @@
     1. [SSH](https://en.wikipedia.org/wiki/Secure_Shell)
     1. [sudo](https://en.wikipedia.org/wiki/Sudo)
 1. Lab #4 - DHCP
+    1. [Ports](https://en.wikipedia.org/wiki/List_of_TCP_and_UDP_port_numbers)
     1. [PuTTY](https://en.wikipedia.org/wiki/PuTTY)
     1. [grep](https://en.wikipedia.org/wiki/Grep)
     1. [Wireshark](https://wiki.wireshark.org/)
