@@ -5,6 +5,7 @@
     * [Lab #2](https://github.com/wAlber47/Tech-Journal/wiki/Lab-%232:-DNS-and-the-ADDS-Role)
     * [Lab #3](https://github.com/wAlber47/Tech-Journal/wiki/Lab-%233:-Linux-Configuration)
     * [Lab #4](https://github.com/wAlber47/Tech-Journal/wiki/Lab-%234:-DHCP)
+    * [Lab #5](https://github.com/wAlber47/Tech-Journal/wiki/Lab-%235:-ADDS-and-Group-Policy)
     * [Assignments](https://github.com/wAlber47/Tech-Journal/wiki/Assignment-Help)
     * [Lab Pages](https://github.com/wAlber47/Tech-Journal/wiki/Lab-Pages)
     * [Lectures](https://github.com/wAlber47/Tech-Journal/wiki/Lectures)
