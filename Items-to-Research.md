@@ -19,7 +19,13 @@
 1. [PuTTY](https://en.wikipedia.org/wiki/PuTTY)
 1. [grep](https://en.wikipedia.org/wiki/Grep)
 1. [Wireshark](https://wiki.wireshark.org/)
+
 ### Lab #5 - ADDS and Group Policy
 1. [Group Policy](https://en.wikipedia.org/wiki/Group_Policy)
 1. [Organizational Unit](https://en.wikipedia.org/wiki/Organizational_unit_(computing))
 1. [Network Sharing](https://en.wikipedia.org/wiki/File_sharing)
+
+### Lab #6 - Server Core and Remote Administrator Tools
+1. [Server Core](https://en.wikipedia.org/wiki/Server_Core)
+1. [Remote Administration](https://en.wikipedia.org/wiki/Remote_administration)
+1. [Basic Server Help](https://docs.microsoft.com/en-us/windows-server/get-started/sconfig-on-ws2016)
