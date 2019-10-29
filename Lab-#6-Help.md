@@ -1,0 +1,1 @@
+* [OU Structure](https://github.com/wAlber47/Tech-Journal/wiki/OU-Structure)
