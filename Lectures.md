@@ -4,3 +4,4 @@
 * [Week 4 - DHCP](https://docs.google.com/presentation/d/1771y_k4uFgXqfzB1I5qwT9X9tJ4Z3AcTQPAYE8-Dkss/edit#slide=id.g26a81aa544_0_150)
 * [Week 5 - ADDS and Group Policy](https://docs.google.com/presentation/d/1_RdqIv23B6bxD-3qNuOv9PpW3QkYjENbWlGu89tkYEo/edit#slide=id.p3)
 * [Week 6 - File Services](https://docs.google.com/presentation/d/1szHe-EIw8iiyIKU0OrnaIIeRNFOV2ycUpTGDBSUzFB0/edit#slide=id.p)
+* [Week 7 - Apache](https://docs.google.com/presentation/d/1sAKhDFHAp8m5QrBUHBKKc1rZkH6AFCw8IUSp7ps9jiU/edit)
