@@ -7,4 +7,4 @@
 1. After those commands run without failure, use `systemctl enable httpd` and `systemctl start httpd`
 
 
-* You can make files at `/var/www/html/` that change what is displayed on the web-page. Name them "index.html"
+* You can make files at `/var/www/html/` that change what is displayed on the web-page, name them "index.html"
