@@ -46,3 +46,10 @@
 * Configs: A way to compare what changed, and also can be used as a "back-up" almost, where you can use those settings in a new way if you need to accomplish a similar task. These take very little space and can save you a lot a time.
 * Help Desk Tickets: Where problems will first come into view.
 * Change Management System: Helps keep everyone on the same page, different groups can see what others are doing.
+
+#### Life Cycle Management:
+* Defined as the beginning to end process of acquiring, installing, maintaining, tracking and the retirement of an asset.
+* **Different Methods**:
+    * [CISCO PPDIOO](http://www.ciscopress.com/articles/article.asp?p=1608131&seqNum=3)
+    * [FCAPS](https://en.wikipedia.org/wiki/FCAPS)
+    * [ITIL](https://en.wikipedia.org/wiki/ITIL)
