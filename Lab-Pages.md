@@ -5,3 +5,4 @@
 * [Lab #5: ADDS and Group Policy](https://docs.google.com/document/d/1x9crY4B8ykKc1JTd3JYN8G-cKPt9YJsb_GH1wrTxhoo/edit)
 * [Lab #6: Server Core and Remote Administrator Tools](https://docs.google.com/document/d/1IhIrHa8C-i0TBCYNr-SZd7hZsu24WGMEzNHTdxwwRGI/edit)
 * [Lab #7: Apache](https://docs.google.com/document/d/1Yf4omb9Pmdcs3XWryZQOPSbHlOEanyYGunWBrC2tSd4/edit)
+* [Lab #8: Bash](https://docs.google.com/presentation/d/16UiCZOwK983t9Tnd4hCq1jvcHa8XWLRWMc20JoG7HT8/edit#slide=id.p)
