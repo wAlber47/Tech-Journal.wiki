@@ -1,6 +1,6 @@
 ## **Contents**
 * [Home](https://github.com/wAlber47/Tech-Journal/wiki)
-* [SYS-255-51](https://github.com/wAlber47/Tech-Journal/wiki/SYS-255-51)
+* [SYS-255-51](https://github.com/wAlber47/Tech-Journal/wiki/SYS255:-System-Administration)
     * [Lab #1: Firewall](https://github.com/wAlber47/Tech-Journal/wiki/Lab-%231:-Virtual-Firewall-and-Windows-10-Configuration)
     * [Lab #2: DNS/ADDS](https://github.com/wAlber47/Tech-Journal/wiki/Lab-%232:-DNS-and-the-ADDS-Role)
     * [Lab #3: Linux](https://github.com/wAlber47/Tech-Journal/wiki/Lab-%233:-Linux-Configuration)
@@ -11,4 +11,4 @@
     * [Assignments](https://github.com/wAlber47/Tech-Journal/wiki/Assignment-Notes)
     * [Lab Pages](https://github.com/wAlber47/Tech-Journal/wiki/Lab-Pages)
     * [Lectures](https://github.com/wAlber47/Tech-Journal/wiki/Lectures)
-* [FOR-240-01](https://github.com/wAlber47/Tech-Journal/wiki/FOR-240-01)
+* [FOR-240-01](https://github.com/wAlber47/Tech-Journal/wiki/FOR240:-Digital-Forensics-Analysis)
