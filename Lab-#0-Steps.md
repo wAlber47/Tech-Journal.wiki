@@ -45,7 +45,7 @@
 1. Create two new named users:
     1. first.lastname
     1. first.lastname-adm (domain admin)
-1. Add a Reverse Lookup zone for 10.0.5. network
+1. Add a [Reverse Lookup](https://github.com/wAlber47/Tech-Journal/wiki/Adding-a-DNS-Record) zone for 10.0.5. network
 1. Create an A and PTR record for fw01-yourname
 1. Add the PTR records for ad01 and mgmt01. You should then have 5 total Reverse Lookup Zones. 
 1. Log out and check that your admin login works properly. 
