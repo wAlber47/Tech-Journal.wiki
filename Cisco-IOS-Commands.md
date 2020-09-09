@@ -1,5 +1,10 @@
 ## Page will contain a running list of useful Cisco commands.
 
+### Basics
+* `enable` - logs into enable mode
+* `configure terminal` - logs into configuration mode
+* `interface <port-number>` - enters interface for specified Ethernet interface
+
 ### Lab 2-1: Subnet Design
 * Define VLANs for multiple ports at one time:
     * `(config)# interface range FastEthernet <port-number>` (let's you configure multiple ports at one time)
