@@ -37,7 +37,7 @@ In order to use the Nagios Core web GUI we need to create a password for the "na
 
 ## Install Plugins
 We downloaded the plugins earlier, but now they need to be install and compiled. Navigate to `/tmp/nagios-plugins-2.1.1`.
-* `./configure --with-nagios-user=nagios --with-nagios-group=nagios --with-openssl`\
+* `./configure --with-nagios-user=nagios --with-nagios-group=nagios --with-openssl`
 * `make all`
 * `make install`
 
