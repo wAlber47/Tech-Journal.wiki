@@ -10,3 +10,7 @@
 1. [CentOS 8](https://wiki.centos.org/Manuals/ReleaseNotes/CentOS8.1905)
 1. [samba](https://www.samba.org/samba/what_is_samba.html#:~:text=Samba%20is%20the%20standard%20Windows,2%2C%20Linux%20and%20many%20others.)
 1. [Cockpit](https://cockpit-project.org/running)
+### Lab #3: Docker
+1. [Docker](https://docs.docker.com/)
+1. [Ubuntu Networking](https://ubuntu.com/server/docs/network-configuration)
+1. [Containers](https://www.cio.com/article/2924995/what-are-containers-and-why-do-you-need-them.html)
