@@ -37,7 +37,8 @@ In this part we will use OpenSSL to request and sign certificates.
    1. Make sure the entries match, and leave the 'extra' attributes blank. 
 1. Use SCP to transfer websrv.csr to the Certificate Authority. `scp websrv.csr root@<ip-address>:/etc/pki/CA`
 1. On the Certificate Authority, we will sign the Certificate using `openssl ca -out websrv.crt -infiles websrv.csr`. After this, confirm that the .crt has information using `ls -l` and `cat`. If there is an error, run `echo 1 > serial` and try again. 
-1. 'scp websrv.crt walber@<ip-address>:/etc/pki/tls/certs` will send the file back to the Apache web server.
+1. `scp websrv.crt walber@<ip-address>:/home/walber` will send the file back to the Apache web server.
+1. You will need to move the files to `/etc/pki/tls/certs` in order to proceed. `sudo cp websrv.crt websrv.key /etc/pki/tls/certs`
 
 ## [Configuring Apache for HTTPS](https://champlain.instructure.com/courses/1413996/assignments/17010974?module_item_id=61314759)
 You will use the certificate file your group created to set up HTTPS on your web server.
