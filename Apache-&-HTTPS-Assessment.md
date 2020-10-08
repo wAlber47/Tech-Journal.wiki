@@ -39,7 +39,7 @@ In this part we will use OpenSSL to request and sign certificates.
 1. On the Certificate Authority, we will sign the Certificate using `openssl ca -out websrv.crt -infiles websrv.csr`. After this, confirm that the .crt has information using `ls -l` and `cat`. If there is an error, run `echo 1 > serial` and try again. 
 1. 'scp websrv.crt walber@<ip-address>:/etc/pki/tls/certs` will send the file back to the Apache web server.
 
-## Configuring Apache for HTTPS
+## [Configuring Apache for HTTPS](https://champlain.instructure.com/courses/1413996/assignments/17010974?module_item_id=61314759)
 You will use the certificate file your group created to set up HTTPS on your web server.
 1. Check that "websrv.crt" and "websrv.key" both contain information.
 1. Install mod-ssl with `yum -y install mod_ssl`.
