@@ -44,7 +44,7 @@ In this part we will use OpenSSL to request and sign certificates.
 You will use the certificate file your group created to set up HTTPS on your web server.
 1. Check that "websrv.crt" and "websrv.key" both contain information.
 1. Install mod-ssl with `yum -y install mod_ssl`.
-1. Edit `etc/httpd/conf.d/ssl.conf`, find SSLCertificateFile and SSLCertificateKeyFile and change both of them to match the path and file names on your server.
+1. Edit `/etc/httpd/conf.d/ssl.conf`, find SSLCertificateFile and SSLCertificateKeyFile and change both of them to match the path and file names on your server.
     1. `SSLCertificateFile /etc/pki/tls/certs/websrv.crt`
     1. `SSLCertificateKeyFile /etc/pki/tls/certs/websrv.key`
 1. Add Port #443 to the Firewall and reload. 
