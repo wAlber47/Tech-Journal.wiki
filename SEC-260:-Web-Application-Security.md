@@ -1,1 +1,1 @@
-[Assessment #1: Apache & HTTPS](https://github.com/wAlber47/Tech-Journal/wiki/Apache-HTTPS-Assessment)
+[Assessment #1: Apache & HTTPS](https://github.com/wAlber47/Tech-Journal/wiki/Apache-&-HTTPS-Assessment)
