@@ -14,3 +14,7 @@
 1. [Docker](https://docs.docker.com/)
 1. [Ubuntu Networking](https://ubuntu.com/server/docs/network-configuration)
 1. [Containers](https://www.cio.com/article/2924995/what-are-containers-and-why-do-you-need-them.html)
+### Lab #4: Git
+1. [Git](https://en.wikipedia.org/wiki/Git)
+1. [RSA](https://en.wikipedia.org/wiki/RSA_(cryptosystem))
+1. [ReadMes](https://www.makeareadme.com/)
