@@ -12,3 +12,4 @@ In Dynamic Nat, translations are made IP to IP. So you need as many global IP ad
 1. PAT should be accessible now, ping your desired network from multiple PC's and then check:
     1. `R?# show ip nat translations`
 
+[Link to Lab](https://champlain.instructure.com/courses/1413922/assignments/17670940?module_item_id=62777125)
