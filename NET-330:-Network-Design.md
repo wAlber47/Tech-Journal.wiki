@@ -7,3 +7,5 @@
 [DNS](https://github.com/wAlber47/Tech-Journal/wiki/DNS)
 
 [Static NAT](https://github.com/wAlber47/Tech-Journal/wiki/Static-NAT)
+
+[PAT](https://github.com/wAlber47/Tech-Journal/wiki/PAT-Configuration)
