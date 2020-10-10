@@ -5,3 +5,5 @@
 [DHCP](https://github.com/wAlber47/Tech-Journal/wiki/DHCP)
 
 [DNS](https://github.com/wAlber47/Tech-Journal/wiki/DNS)
+
+[Static NAT](https://github.com/wAlber47/Tech-Journal/wiki/Static-NAT)
