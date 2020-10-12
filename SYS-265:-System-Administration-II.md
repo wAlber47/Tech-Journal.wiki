@@ -3,5 +3,6 @@
 * [Lab #1: Network Mangement](https://github.com/wAlber47/Tech-Journal/wiki/Lab-%231:-Network-Management)
 * [Lab #2: Testing New OS](https://github.com/wAlber47/Tech-Journal/wiki/Lab-%232:-Testing-New-OS)
 * [Lab #3: Docker](https://github.com/wAlber47/Tech-Journal/wiki/Lab-%233:-Docker)
+* [Lab #4: Git](https://github.com/wAlber47/Tech-Journal/wiki/Lab-%234:-Git-&-Linux)
 ## Projects
 * [Project #1: Open-Source Network Management](https://github.com/wAlber47/Tech-Journal/wiki/Project-%231:-Network-Management)
