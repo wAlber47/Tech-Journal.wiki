@@ -18,3 +18,7 @@
 1. [Git](https://en.wikipedia.org/wiki/Git)
 1. [RSA](https://en.wikipedia.org/wiki/RSA_(cryptosystem))
 1. [ReadMes](https://www.makeareadme.com/)
+### Lab #5: Ansible
+1. [Ansible](https://www.ansible.com/)
+1. [Webmin](https://www.webmin.com/)
+1. [Chocolatey](https://chocolatey.org/)
