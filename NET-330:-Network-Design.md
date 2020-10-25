@@ -11,3 +11,5 @@
 [PAT](https://github.com/wAlber47/Tech-Journal/wiki/PAT-Configuration)
 
 [OSPF](https://github.com/wAlber47/Tech-Journal/wiki/OSPF)
+
+[BGP](https://github.com/wAlber47/Tech-Journal/wiki/BGP)
