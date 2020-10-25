@@ -21,3 +21,8 @@
 * Assign IP Helper Address:
     * `(config-if)# ip helper-address <ip-address of dhcp server>`
 
+### Lab 8-2: BGP
+* Set default route:
+    * `ip route 0.0.0.0 0.0.0.0 <ip-address>`
+* Send default route information to other routers in the area, run from the OSPF configuration.
+    * `default-information originate`
