@@ -2,5 +2,4 @@
 
 [Installation & Configuration](https://github.com/wAlber47/Tech-Journal/wiki/GlusterFS-Installation)
 
-## #TODO
-To see GlusterFS in action, view our [Demo Video](streamable.com)
+To see GlusterFS in action, view our [Demo Video](https://streamable.com/nhscl7)
