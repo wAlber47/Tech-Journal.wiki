@@ -6,3 +6,4 @@
 * [Lab #4: Git](https://github.com/wAlber47/Tech-Journal/wiki/Lab-%234:-Git-&-Linux)
 ## Projects
 * [Project #1: Open-Source Network Management](https://github.com/wAlber47/Tech-Journal/wiki/Project-%231:-Network-Management)
+* [Project #2: Network Storage](https://github.com/wAlber47/Tech-Journal/wiki/Project-%232:-Network-Storage)
