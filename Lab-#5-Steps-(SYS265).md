@@ -29,7 +29,7 @@ ansible --version
 * [Ansible Galaxy](https://galaxy.ansible.com/) contains all of the packages that can be run on Ansible.
 ## Windows Configuration
 * Run Powershell as an Administrator
-    * `wget https://raw.githubusercontent.com/ansible/ansible/devel/examples/scripts/ConfigureRemotingForAnsible.ps1 -outfile ansible.ps1
+    * `wget https://raw.githubusercontent.com/ansible/ansible/devel/examples/scripts/ConfigureRemotingForAnsible.ps1 -outfile ansible.ps1`
 * Then run the script that was downloaded.
     * `Unblock-File .\ansible.ps1`
     * `.\ansible.ps1 -Verbose`
