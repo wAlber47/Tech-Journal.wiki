@@ -8,3 +8,4 @@
 ## Projects
 * [Project #1: Open-Source Network Management](https://github.com/wAlber47/Tech-Journal/wiki/Project-%231:-Network-Management)
 * [Project #2: Network Storage](https://github.com/wAlber47/Tech-Journal/wiki/Project-%232:-Network-Storage)
+* [Final Project](https://github.com/TrippCC/SYS-265_FinalProject/wiki/System-Administration-II-Final-Project-Home-Page)
