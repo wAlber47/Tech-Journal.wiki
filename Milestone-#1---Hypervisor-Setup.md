@@ -1,13 +1,81 @@
-## EXSI Install & Configuration
-
+## EXSI Install
 On the cyber.local network, navigate to `super-ipmi4.cyber.local` and `\\rackstation.cyber.local\isos\F21`.
 
 From there, log in to the IPMI with the credentials provided, and navigate to **Virtual Media** -> **CD-ROM Image**.
 
-Enter the share host as rackstation, and then the path to the image relative to rackstation, then enter your cyber.local credentials.
+Enter the share host as rackstation, and then the path to the image relative to rackstation, then enter your cyber.local credentials. This can be seen here:
 
-
+![image](https://user-images.githubusercontent.com/31737046/131870887-a7a1be27-219f-44cb-8b51-81653dd02ce4.png)
 
 **Restart** the IPMI, and use **Remote Control** -> **iKVM/HTML5** to remotely manage the server. Once the machine posts, click **F11** and select **ATEN Virtual CDROM YS0J** as the boot device. ESXi should begin installing.
 
-After the first phase of installation completes, follow the prompts and select the **smaller** disk. You should then enter the password, mine is `paSS12345!`. Complete the remaining prompts and ESXi should finish installing.
+After the first phase of installation completes, follow the prompts and select the **smaller** disk. You should then enter the **password for root**, mine is `paSS12345!`. 
+
+Complete the remaining prompts and ESXi should finish installing. Once this process completes, you should **remove the image** and **reboot**. 
+
+## EXSi Configuration
+The system should come set with a **DHCP** address within the Foster network, this should be **changed** to our **assigned static address**.
+
+Click **F2** and enter root password to go to the Initial System Customization Menu. 
+
+Firstly, select **Management Network** should be configured, then set up **IPv4 Configuration** and **DNS Configuration**. The configuration should be set as follows:
+
+![image](https://user-images.githubusercontent.com/31737046/131872746-7d3a80bf-5a13-4b38-b399-1f4b6022b5a6.png)
+![dnsconfig](https://user-images.githubusercontent.com/31737046/131873959-37531f99-57d4-434d-a44c-9d4f457cd12e.PNG)
+
+Hit **Escape**, and select **Yes** to **Restart Network Management**.
+
+After this, we should connect to **https://super4.cyber.local** and sign in using our created credentials.
+
+## Uploading ISO's
+Navigate to **Storage**, and *Rename** the **Datastores** as follows: 
+
+![image](https://user-images.githubusercontent.com/31737046/131877826-4b178774-2b98-4db6-a34d-25aea2607def.png)
+
+From there, navigate to **datastore2**'s browser. There should be nothing in there. **Create** a directory named **isos**. 
+
+Using the **Upload** option, we should select **vyos** and **xubuntu** from **Rackstation**. Datastore2 should now look like this:
+
+![image](https://user-images.githubusercontent.com/31737046/131878487-8d39c2ec-f3db-4493-8482-c3d6fc7c8bfe.png)
+
+## Creating Virtual Switch
+This will hold the 480-WAN which will hold the firewall and the management virtual machine, as well as some other things. 
+
+To start, go to **Networking** -> **Virtual Switches** -> **Add Standard Virtual Switch**. It should be configured as follows: 
+
+![image](https://user-images.githubusercontent.com/31737046/131878987-a055c7f3-9063-4c2c-90a8-7ff68609c349.png)
+
+Now that the virtual switch is created, a **port group** needs to be **created**. The configuration for that can be found here: 
+
+![image](https://user-images.githubusercontent.com/31737046/131879383-175f2cfa-d306-4667-b669-6bd0823ee748.png)
+
+From here, we can **create** a **firewall** using VyOS. 
+
+## Firewall Configuration
+A virtual machine for VyOS needs to be created. For this, select **Virtual Machines** -> **Create/Register VM** in ESXi. The following screenshots display the configuration settings to be followed:
+![image](https://user-images.githubusercontent.com/31737046/131880071-e7346f53-e2e5-4ce0-b8a0-ca5a58b50fce.png)
+![image](https://user-images.githubusercontent.com/31737046/131880123-16b7b5e9-8a8d-4303-a9e5-a11a4a42cbad.png)
+
+For **Virtual Hardware**:
+- CPU: 1
+- Memory: 1024 MB
+- Hard Disk #1: 8 GB - Thin Provisioned
+- Network Adapter #1: VM Network
+- Network Adapter #2: 480-WAN
+- CD/DVD Drive #1: Point to the VyOS ISO File
+
+Once the VM has been created, we can **Power On** and **Open a Console**. Select **Live Version** and let the VM boot. **Login** to VyOS with `vyos/vyos`.
+
+To install the VyOS image, type `install image` and confirm the default options. For the **administrator** password, use **ENcERiciDEr**.
+
+Next, **Power Off** the system, `poweroff`. Back in ESXi, remove the CD drive, and deselect Power On. From there, **take a snapshot** on ESXi. Name this `Base`.
+
+Back on VyOS, log back in. We are now going to configure the interfaces. The command for this is `set interfaces ethernet eth0 address 192.168.3.44/24` and `set interfaces ethernet eth1 address 10.0.17.2/24`. Now, it should be able to ping the room gateway, (192.168.3.250). Set the descriptions of the two interfaces using `set interfaces ethernet eth0 description FOSTER-CYBER.LOCAL` and `set interfaces ethernet eth1 480-WAN`. 
+
+After this, we need to set the default gateway for the interfaces. This can be done with `set protocols static route 0.0.0.0/0 next-hop 192.168.3.250`.
+
+Next, set the name servers using `set system name-server 192.168.4.4` and `set system name-server 192.168.4.5`.
+
+Next, set DNS forwarding using `set service dns forwarding listen-address 10.0.17.2`, `set service dns forwarding allow-from 10.0.17.0/24`, and `set service dns forwarding system`.
+
+fill in tech journal with steps follwoing 10 minute mark
