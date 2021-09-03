@@ -1,6 +1,6 @@
 ## **Contents**
 * [Home](https://github.com/wAlber47/Tech-Journal/wiki)
-* [SEC-350](https://github.com/wAlber47/Tech-Journal/wiki/SEC-350%3A-Network-%26-Security-Controls)
+* [SYS-480](https://github.com/wAlber47/Tech-Journal/wiki/SYS-480-Advanced-Topics-in-Networking)
 * [SYS-265](https://github.com/wAlber47/Tech-Journal/wiki/SYS-265:-System-Administration-II)
 * [NET-330](https://github.com/wAlber47/Tech-Journal/wiki/NET-330:-Network-Design)
 * [SEC-260](https://github.com/wAlber47/Tech-Journal/wiki/SEC-260:-Web-Application-Security)
