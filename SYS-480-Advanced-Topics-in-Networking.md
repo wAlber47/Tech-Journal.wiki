@@ -1,1 +1,15 @@
-Main Page for Advanced Topics in Networking
+#### **Main Page for Advanced Topics in Networking**
+
+## Bare Metal Documentation
+### [Milestone #1](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%231---Hypervisor-Setup)
+- [EXSi Install](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%231---Hypervisor-Setup#exsi-install)
+- [EXSi Configuration](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%231---Hypervisor-Setup#exsi-configuration)
+- [Uploading ISOs](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%231---Hypervisor-Setup#uploading-isos)
+- [Creating Virtual Switch](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%231---Hypervisor-Setup#creating-virtual-switch)
+- [Firewall Configuration](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%231---Hypervisor-Setup#firewall-configuration)
+
+### [Milestone #2](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%232)
+- [Subcategories here](google.com)
+- [Subcategories here](google.com)
+
+##### [Passwords](https://github.com/wAlber47/Tech-Journal/wiki/SYS480-Paswords)
