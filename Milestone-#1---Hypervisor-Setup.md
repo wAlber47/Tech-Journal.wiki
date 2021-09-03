@@ -57,12 +57,14 @@ A virtual machine for VyOS needs to be created. For this, select **Virtual Machi
 ![image](https://user-images.githubusercontent.com/31737046/131880123-16b7b5e9-8a8d-4303-a9e5-a11a4a42cbad.png)
 
 For **Virtual Hardware**:
-- CPU: 1
-- Memory: 1024 MB
-- Hard Disk #1: 8 GB - Thin Provisioned
-- Network Adapter #1: VM Network
-- Network Adapter #2: 480-WAN
-- CD/DVD Drive #1: Point to the VyOS ISO File
+| Device  | Configuration |
+| ------------- | ------------- |
+| CPU | 1 |
+| Memory | 1024 MB |
+| Hard Disk #1 | 8 GB (Thin) |
+| Network Adapter #1 | VM Network |
+| Network Adapter #2 | 480-WAN |
+| CD/DVD Drive #1 | VyOS ISO |
 
 Once the VM has been created, we can **Power On** and **Open a Console**. Select **Live Version** and let the VM boot. **Login** to VyOS with `vyos/vyos`.
 
@@ -70,12 +72,21 @@ To install the VyOS image, type `install image` and confirm the default options.
 
 Next, **Power Off** the system, `poweroff`. Back in ESXi, remove the CD drive, and deselect Power On. From there, **take a snapshot** on ESXi. Name this `Base`.
 
-Back on VyOS, log back in. We are now going to configure the interfaces. The command for this is `set interfaces ethernet eth0 address 192.168.3.44/24` and `set interfaces ethernet eth1 address 10.0.17.2/24`. Now, it should be able to ping the room gateway, (192.168.3.250). Set the descriptions of the two interfaces using `set interfaces ethernet eth0 description FOSTER-CYBER.LOCAL` and `set interfaces ethernet eth1 480-WAN`. 
+Back on VyOS, log back in. We are now going to **configure** the **interfaces**, the commands for this is:
+- `set interfaces ethernet eth0 address 192.168.3.44/24`
+- `set interfaces ethernet eth1 address 10.0.17.2/24`
+- `set interfaces ethernet eth0 description FOSTER-CYBER.LOCAL`
+- `set interfaces ethernet eth1 description 480-WAN`
 
-After this, we need to set the default gateway for the interfaces. This can be done with `set protocols static route 0.0.0.0/0 next-hop 192.168.3.250`.
+Now, it should be able to ping the room gateway, (192.168.3.250).
 
-Next, set the name servers using `set system name-server 192.168.4.4` and `set system name-server 192.168.4.5`.
+After this, we need to set the **default gateway** for the interfaces. This can be done with: 
+- `set protocols static route 0.0.0.0/0 next-hop 192.168.3.250`.
 
-Next, set DNS forwarding using `set service dns forwarding listen-address 10.0.17.2`, `set service dns forwarding allow-from 10.0.17.0/24`, and `set service dns forwarding system`.
+Next, set the **name servers** and **DNS forwarding** using: 
+- `set system name-server 192.168.4.4` `set system name-server 192.168.4.5`.
+- `set service dns forwarding listen-address 10.0.17.2`
+- `set service dns forwarding allow-from 10.0.17.0/24`
+- `set service dns forwarding system`.
 
-fill in tech journal with steps follwoing 10 minute mark
+fill in tech journal with steps following 10 minute mark
