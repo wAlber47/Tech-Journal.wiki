@@ -1,7 +1,7 @@
 #### **Main Page for Advanced Topics in Networking**
 
 ## Bare Metal Documentation
-### [Milestone #1](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%231---Hypervisor-Setup)
+### [Milestone #1: Hypervisor Setup](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%231---Hypervisor-Setup)
 - [EXSi Install](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%231---Hypervisor-Setup#exsi-install)
 - [EXSi Configuration](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%231---Hypervisor-Setup#exsi-configuration)
 - [Uploading ISOs](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%231---Hypervisor-Setup#uploading-isos)
