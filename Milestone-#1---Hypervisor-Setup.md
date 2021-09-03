@@ -27,7 +27,7 @@ Hit **Escape**, and select **Yes** to **Restart Network Management**.
 
 After this, we should connect to **https://super4.cyber.local** and sign in using our created credentials.
 
-## Uploading ISO's
+## Uploading ISOs
 Navigate to **Storage**, and *Rename** the **Datastores** as follows: 
 
 ![image](https://user-images.githubusercontent.com/31737046/131877826-4b178774-2b98-4db6-a34d-25aea2607def.png)
