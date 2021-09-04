@@ -4,7 +4,7 @@
 ### [Milestone #1: Hypervisor Setup](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%231---Hypervisor-Setup)
 - [EXSi Install](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%231---Hypervisor-Setup#exsi-install)
 - [EXSi Configuration](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%231---Hypervisor-Setup#exsi-configuration)
-- [Uploading ISOs](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%231---Hypervisor-Setup#uploading-isos)
+- [Uploading Initial ISOs](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%231---Hypervisor-Setup#uploading-initial-isos)
 - [Creating Virtual Switch](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%231---Hypervisor-Setup#creating-virtual-switch)
 - [Firewall Configuration](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%231---Hypervisor-Setup#firewall-configuration)
 
