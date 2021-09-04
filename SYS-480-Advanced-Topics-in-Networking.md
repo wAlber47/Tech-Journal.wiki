@@ -7,6 +7,7 @@
 - [Uploading Initial ISOs](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%231---Hypervisor-Setup#uploading-initial-isos)
 - [Creating Virtual Switch](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%231---Hypervisor-Setup#creating-virtual-switch)
 - [Firewall Configuration](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%231---Hypervisor-Setup#firewall-configuration)
+- [Ubuntu Configuration](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%231---Hypervisor-Setup#ubuntu-configuration)
 
 ### [Milestone #2](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%232)
 - [Subcategories here](google.com)
