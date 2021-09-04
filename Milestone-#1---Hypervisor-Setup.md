@@ -89,4 +89,31 @@ Next, set the **name servers** and **DNS forwarding** using:
 - `set service dns forwarding allow-from 10.0.17.0/24`
 - `set service dns forwarding system`.
 
-fill in tech journal with steps following 10 minute mark
+Following this, we need to **masquerade** the IP addresses:
+- `set nat source rule 10 source address 10.0.17.0/24`
+- `set nat source rule 10 source out`
+- `set nat source rule 10 outbound-interface eth0`
+- `set nat source rule 10 translation address masquerade`
+
+Then, set the **host name**:
+- `set system host-name 480-fw4`
+
+With all that done, we can **commit** and **save**, and double check the interfaces.
+
+## Ubuntu Configuration
+We want to first create a new virtual machine within ESXi. This can be done from the Navigator menu by right click **Virtual Machines** -> **Create/Register VM**.
+
+The following screenshots display how it should be configured:
+![image](https://user-images.githubusercontent.com/31737046/132103797-a610a994-f4b9-4824-98a1-b5b6aac12e95.png)
+![image](https://user-images.githubusercontent.com/31737046/132103819-c95a5ca8-b4be-40d9-9e3c-fe7008460340.png)
+
+For **Virtual Hardware**:
+| Device  | Configuration |
+| ------------- | ------------- |
+| CPU | 2 |
+| Memory | 3 GB |
+| Hard Disk #1 | 30 GB (Thin) |
+| Hard Disk #2 | Default (Thin) |
+| Network Adapter #1 | VM Network |
+| CD/DVD Drive #1 | xubuntu |
+
