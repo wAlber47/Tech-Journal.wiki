@@ -27,8 +27,8 @@ Hit **Escape**, and select **Yes** to **Restart Network Management**.
 
 After this, we should connect to **https://super4.cyber.local** and sign in using our created credentials.
 
-## Uploading ISOs
-Navigate to **Storage**, and *Rename** the **Datastores** as follows: 
+## Uploading Initial ISOs
+Navigate to **Storage**, and **Rename** the **Datastores** as follows: 
 
 ![image](https://user-images.githubusercontent.com/31737046/131877826-4b178774-2b98-4db6-a34d-25aea2607def.png)
 
@@ -117,3 +117,5 @@ For **Virtual Hardware**:
 | Network Adapter #1 | VM Network |
 | CD/DVD Drive #1 | xubuntu |
 
+From here, you can **power on** the Virtual Machine. You can follow the **default option** up until the **Who are you?** page. Those configurations should look like this, with the **password** set as `password123`:
+![image](https://user-images.githubusercontent.com/31737046/132103966-5e3c5648-2cf8-4c3c-a3c4-ac5e1802a244.png)
