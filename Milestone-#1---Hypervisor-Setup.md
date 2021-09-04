@@ -119,3 +119,7 @@ For **Virtual Hardware**:
 
 From here, you can **power on** the Virtual Machine. You can follow the **default option** up until the **Who are you?** page. Those configurations should look like this, with the **password** set as `password123`:
 ![image](https://user-images.githubusercontent.com/31737046/132103966-5e3c5648-2cf8-4c3c-a3c4-ac5e1802a244.png)
+
+You should then wait while the Virtual Machine installs.
+
+Once the installation **finishes**, you should remove the ISO file from the CD Drive. Once that is complete you can sign in.
