@@ -1,0 +1,27 @@
+**Page contains journal entries and troubleshooting steps for the labs and activities completed in this module.**
+## Host Discovery Activity
+For this activity, we were using various techniques to enumerate hosts within our target network. In the beginning, we manually created one liners to ping IP's in a range. At the end of the activity, we used NMAP to accomplish this same task.
+
+### Using One Liners
+The first task was to create a one liner that would ping sweep a range of addresses. This is the method that was found to accomplish this:
+
+`for i in $(seq 2 50); do ping 10.0.5.$i -c1 & done | grep -o "from 10.0.5.*" | grep -Eo '[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}' > sweep.txt`
+
+I'm fairly certain that there is a much simpler way to do this, possibly eliminating one of the `grep` statements. However, in my efforts to accomplish this I was unable to produce a result that was only the IP Address. The other commands produced similar results, but they all contained other text that wasn't necessary in the results. 
+
+We also used `fping` to sweep a range of addresses, this was a much more simple command:
+
+`fping -g -a -q 10.0.5.0/24 > sweep.txt`
+
+![image](https://user-images.githubusercontent.com/31737046/132372821-80b6b505-1711-497d-b09c-d1628697f8f1.png)
+
+Both of these could also be run without the `>` or with a `tee` statement in order to produce live results. 
+
+### Using NMAP
+This is an extremely large tool that can be used for lots of things, so starting out we focused on the `-sn` switch within the command. This tells the command not to a port scan after host discovery, and to only produce a list of available hosts that responded to it's probes. Often also known as a ping scan.
+
+With the NMAP scans, the syntax for the one liners could be much simpler. For example, I was able to figure out how to use this ping sweep to only use one `grep` command. This can be seen here:
+
+![image](https://user-images.githubusercontent.com/31737046/132373613-eba25dd3-6349-41ea-8d40-1a53e1bac043.png)
+
+With could modify this to do more than just host discovery in the future, simply by switching out the options that are ran with the command. 
