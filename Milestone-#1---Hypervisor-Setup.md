@@ -136,4 +136,4 @@ To fix the connection, we go to **Network Settings** -> **Edit Wired Connections
 
 ![image](https://user-images.githubusercontent.com/31737046/132266949-015c2b26-21e2-4d4b-a637-079aa1244971.png)
 
-This should hopefully connect the Ubuntu virtual machine to the network. Once it connects to the network the steps for this lab are complete.
+This should hopefully **connect** the Ubuntu virtual machine to the network. Once it connects to the network the steps for this lab are **complete**.
