@@ -7,6 +7,6 @@
     - [Host Discovery Activity](https://github.com/wAlber47/Tech-Journal/wiki/Module-%232-Journal-Entry#host-discovery-activity)
         - [Using One Liners](https://github.com/wAlber47/Tech-Journal/wiki/Module-%232-Journal-Entry#using-one-liners)
         - [Using NMAP](https://github.com/wAlber47/Tech-Journal/wiki/Module-%232-Journal-Entry#using-one-liners)
-    - [Port Scanning #1](https://github.com/wAlber47/Tech-Journal/wiki/Module-%232-Journal-Entry/_edit#port-scanning-1)
+    - [Port Scanning #1](https://github.com/wAlber47/Tech-Journal/wiki/Module-%232-Journal-Entry#port-scanning-1)
     - [Port Scanning #2](
 ##### [Reflection](https://github.com/wAlber47/Tech-Journal/wiki/Module-%232-Reflection)
