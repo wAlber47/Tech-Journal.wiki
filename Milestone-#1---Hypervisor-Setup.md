@@ -123,3 +123,17 @@ From here, you can **power on** the Virtual Machine. You can follow the **defaul
 You should then wait while the Virtual Machine installs.
 
 Once the installation **finishes**, you should remove the ISO file from the CD Drive. Once that is complete you can sign in.
+
+After that, install **git** with `sudo apt install git` and download the **480 Share** with `git clone https://github.com/gmcyber/480share`. Double check that the repository installed correctly. It should include the `ubuntu-sealer.sh`. This will do a lot of things to help up prepare to clone the Virtual Machine. **After** this script runs, shutdown the Virtual Machine with `sudo shutdown -h now`.
+
+Back in ESXi, take a **snapshot** named "Base".
+
+Now that it's been completely configured, we can change the **Network Adapter** to **480-WAN**. Power on the VM. 
+
+Next, create a **new user** named william, with the password `paSS12345`. Make this user an administrator. After this, remove champuser.
+
+To fix the connection, we go to **Network Settings** -> **Edit Wired Connections** -> **IPv4**, change the method to manual and add in this configuration:
+
+![image](https://user-images.githubusercontent.com/31737046/132266949-015c2b26-21e2-4d4b-a637-079aa1244971.png)
+
+This should hopefully connect the Ubuntu virtual machine to the network. Once it connects to the network the steps for this lab are complete.
