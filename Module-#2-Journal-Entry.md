@@ -25,3 +25,10 @@ With the NMAP scans, the syntax for the one liners could be much simpler. For ex
 ![image](https://user-images.githubusercontent.com/31737046/132373613-eba25dd3-6349-41ea-8d40-1a53e1bac043.png)
 
 With could modify this to do more than just host discovery in the future, simply by switching out the options that are ran with the command. 
+
+## Port Scanning #1
+Looking more into ping sweeping methods, similar to the Host Discovery activity, more focused on Bash and NMAP than the Host Discovery activity. In this journal, I'm not going to cover the basic stuff as that was straightforward and understood easily for me. 
+
+For the main part of this lab, we were modifying and running a bash script against a specific set of files. These two files, `hosttargets.txt` and `porttargets.txt`, were referenced in the main script, [portscanner.sh](https://github.com/wAlber47/Tech-Journal/blob/master/sec335/mod2/portscanner.sh). My version of this script was modified slightly from the original to take user input for the location of these files. This just makes it easier to use in the future as instead of editing the script I can just input different files after running. 
+
+As for the other steps in this lab, they were all easily understood, and they can be found [here](https://docs.google.com/document/d/1Q7Cf-h3pGgNaEqsj0qLblp6_Mtz6M9YT0ht2O6Oiiz8/edit#heading=h.fh8dcs1sbt6n) for any further information.
