@@ -3,5 +3,8 @@
 - [Journal Entry](https://github.com/wAlber47/Tech-Journal/wiki/Week-%231-Journal-Entries)
 - [Passive Reconnaissance Assignment](https://github.com/wAlber47/Tech-Journal/blob/master/sec335/Passive%20Reconnaisance.pdf)
 ## Module #2: Active Recon
-- journal entry
-- assignments
+- [Journal Entry](https://github.com/wAlber47/Tech-Journal/wiki/Module-%232-Journal-Entry#host-discovery-activity)
+    - [Host Discovery Activity](https://github.com/wAlber47/Tech-Journal/wiki/Module-%232-Journal-Entry#host-discovery-activity)
+        - [Using One Liners](https://github.com/wAlber47/Tech-Journal/wiki/Module-%232-Journal-Entry#using-one-liners)
+        - [Using NMAP](https://github.com/wAlber47/Tech-Journal/wiki/Module-%232-Journal-Entry#using-one-liners)
+    - [Port Scanning #1](
