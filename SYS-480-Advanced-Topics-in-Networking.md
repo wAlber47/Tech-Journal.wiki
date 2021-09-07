@@ -10,12 +10,10 @@
 - [Firewall Configuration](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%231---Hypervisor-Setup#firewall-configuration)
 - [Ubuntu Configuration](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%231---Hypervisor-Setup#ubuntu-configuration)
 ##### [Daily Work Journal](https://github.com/wAlber47/Tech-Journal/wiki/Daily-Work-Journal:-Milestone-%231)
-
+##### [Passwords](https://github.com/wAlber47/Tech-Journal/wiki/Passwords:-Milestone-%231_
 
 ***
 
 ### [Milestone #2](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%232)
 - [Subcategories here](google.com)
 - [Subcategories here](google.com)
-
-##### [Passwords](https://github.com/wAlber47/Tech-Journal/wiki/SYS480-Paswords)
