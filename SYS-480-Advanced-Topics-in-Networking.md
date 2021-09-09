@@ -9,6 +9,7 @@
 - [Creating Virtual Switch](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%231---Hypervisor-Setup#creating-virtual-switch)
 - [Firewall Configuration](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%231---Hypervisor-Setup#firewall-configuration)
 - [Ubuntu Configuration](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%231---Hypervisor-Setup#ubuntu-configuration)
+#### [Video Link](https://streamable.com/ir0289)
 ##### [Daily Work Journal](https://github.com/wAlber47/Tech-Journal/wiki/Daily-Work-Journal:-Milestone-%231)
 ##### [Passwords](https://github.com/wAlber47/Tech-Journal/wiki/Passwords:-Milestone-%231)
 
