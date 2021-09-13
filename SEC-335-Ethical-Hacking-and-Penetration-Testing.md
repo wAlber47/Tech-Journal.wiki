@@ -1,6 +1,6 @@
 **Main Page for Ethical Hacking and Penetration Testing**
 ## Module #1: Passive Recon
-- [Journal Entry](https://github.com/wAlber47/Tech-Journal/wiki/Week-%231-Journal-Entries)
+- [Journal Entry](https://github.com/wAlber47/Tech-Journal/wiki/Module-%231-Journal-Entries)
 - [Passive Reconnaissance Assignment](https://github.com/wAlber47/Tech-Journal/blob/master/sec335/mod1/Passive%20Reconnaissance.pdf)
 ## Module #2: Active Recon
 - [Journal Entry](https://github.com/wAlber47/Tech-Journal/wiki/Module-%232-Journal-Entry#host-discovery-activity)
