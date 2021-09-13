@@ -32,3 +32,23 @@ Looking more into ping sweeping methods, similar to the Host Discovery activity,
 For the main part of this lab, we were modifying and running a bash script against a specific set of files. These two files, `hosttargets.txt` and `porttargets.txt`, were referenced in the main script, [portscanner.sh](https://github.com/wAlber47/Tech-Journal/blob/master/sec335/mod2/portscanner.sh). My version of this script was modified slightly from the original to take user input for the location of these files. This just makes it easier to use in the future as instead of editing the script I can just input different files after running. 
 
 As for the other steps in this lab, they were all easily understood, and they can be found [here](https://docs.google.com/document/d/1Q7Cf-h3pGgNaEqsj0qLblp6_Mtz6M9YT0ht2O6Oiiz8/edit#heading=h.fh8dcs1sbt6n) for any further information.
+
+## Port Scanning #2
+In order to run an NMAP Scan against any port, you simply run `sudo nmap <ip-address> -p <port>`.
+
+To turn on "High Performance Mode" on a Windows 10 Machine, simply run `powercfg -list`, then `powercfg /setactive <GUID>`.
+
+#### Syntax
+- Always run scans as sudo.
+- use `nmap [target]` to perform a basic scan on a single target.
+
+#### Flags
+- `-sV` = perform version detection of the services running on the open port
+- `-A` = called 'Aggressive Detection Mode' and it runs several operations at once (which are additional flags).
+- `-p` = used to specify ports to run the scan against, can do a range or lists.
+- `-O` = Operating system detection
+- `T0` through `T5` specifies the level of aggression the scan will be performed with.
+
+I've also found this cheat sheet and the NMAP documentation that seem to be very useful:
+##### [nmap Cheat Sheet](https://cs.lewisu.edu/~klumpra/camssem2015/nmapcheatsheet1.pdf)
+##### [Documentation](https://nmap.org/book/port-scanning-options.html)
