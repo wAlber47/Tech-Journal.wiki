@@ -10,3 +10,6 @@
     - [Port Scanning #1](https://github.com/wAlber47/Tech-Journal/wiki/Module-%232-Journal-Entry#port-scanning-1)
     - [Port Scanning #2](https://github.com/wAlber47/Tech-Journal/wiki/Module-%232-Journal-Entry#port-scanning-2)
 ##### [Reflection](https://github.com/wAlber47/Tech-Journal/wiki/Module-%232-Reflection)
+
+
+### [NMAP Cheat Sheet](https://github.com/wAlber47/Tech-Journal/wiki/NMAP-Cheat-Sheet)
