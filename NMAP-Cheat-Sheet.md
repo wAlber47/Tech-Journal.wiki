@@ -11,6 +11,8 @@
 - `-A` = called 'Aggressive Detection Mode' and it runs several operations at once (which are additional flags).
 - `-p` = used to specify ports to run the scan against, can do a range or lists.
 - `-O` = Operating system detection
+- `-Pn` = skip host discovery
+- `--open` = only report the open machines
 - `T0` through `T5` specifies the level of aggression the scan will be performed with.
 
 #### External Guides/Documentation
