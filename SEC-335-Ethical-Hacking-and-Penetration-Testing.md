@@ -9,6 +9,11 @@
         - [Using NMAP](https://github.com/wAlber47/Tech-Journal/wiki/Module-%232-Journal-Entry#using-one-liners)
     - [Port Scanning #1](https://github.com/wAlber47/Tech-Journal/wiki/Module-%232-Journal-Entry#port-scanning-1)
     - [Port Scanning #2](https://github.com/wAlber47/Tech-Journal/wiki/Module-%232-Journal-Entry#port-scanning-2)
+## Module #3: DNS
+    - [DNS Enumeration Activity](https://github.com/wAlber47/Tech-Journal/wiki/Module-%233-Journal-Entries)
+        - [Port Scanner](https://github.com/wAlber47/Tech-Journal/wiki/Module-%233-Journal-Entries#port-scanner)
+        - [DNS Resolver](https://github.com/wAlber47/Tech-Journal/wiki/Module-%233-Journal-Entries#dns-resolver)
+
 ##### [Reflection](https://github.com/wAlber47/Tech-Journal/wiki/Module-%232-Reflection)
 
 
