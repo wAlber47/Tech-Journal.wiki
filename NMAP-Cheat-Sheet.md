@@ -18,3 +18,4 @@
 #### External Guides/Documentation
 ##### [nmap Cheat Sheet](https://cs.lewisu.edu/~klumpra/camssem2015/nmapcheatsheet1.pdf)
 ##### [Official Documentation](https://nmap.org/book/port-scanning-options.html)
+##### [Explain Shell](https://explainshell.com/)
