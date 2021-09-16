@@ -20,4 +20,4 @@
 - [Subcategories here](google.com)
 #### [Video Link](
 #### [Daily Work Journal](
-#### [Passwords](https://github.com/wAlber47/Tech-Journal/wiki/Passwords:-Bare-Metal)
+##### [Passwords](https://github.com/wAlber47/Tech-Journal/wiki/Passwords:-Bare-Metal)
