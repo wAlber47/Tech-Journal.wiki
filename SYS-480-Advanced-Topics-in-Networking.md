@@ -15,6 +15,6 @@
 
 ***
 
-### [Milestone #2](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%232)
+### [Milestone #2: Active Directory](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%232)
 - [Subcategories here](google.com)
 - [Subcategories here](google.com)
