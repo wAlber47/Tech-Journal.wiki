@@ -16,8 +16,12 @@
 ***
 
 ### [Milestone #2: Active Directory](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%232)
-- [Subcategories here](google.com)
-- [Subcategories here](google.com)
+- [Server 2019 Creation](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%232#server19-creation)
+- [Deploying Active Directory](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%232#deploying-active-directory)
+     - [Installing ADDS+DNS](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%232#installing-addsdns-on-powershell)
+    - [DNS Configuration](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%232#dns-configuration]
+    - [Enabling RDP](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%232#enabling-rdp)
+    - [DHCP Configuration](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%232#dhcp-configuration)
 #### [Video Link](
 #### [Daily Work Journal](
 ##### [Passwords](https://github.com/wAlber47/Tech-Journal/wiki/Passwords:-Bare-Metal)
