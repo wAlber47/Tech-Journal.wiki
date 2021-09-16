@@ -5,3 +5,4 @@
 | VyOS | vyos | ENcERiciDEr |
 | ubuntu | champuser (old) | password123 |
 | ubuntu | william | paSS12345 |
+| server19 | deployer | paSS12345! |
