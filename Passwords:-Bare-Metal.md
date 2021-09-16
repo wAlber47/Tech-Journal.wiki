@@ -7,3 +7,4 @@
 | ubuntu | william | paSS12345 |
 | server19 | Adminstrator | paSS12345! |
 | server19 | deployer | paSS12345! |
+| domain | william-adm | paSS12345! |
