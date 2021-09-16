@@ -11,10 +11,13 @@
 - [Ubuntu Configuration](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%231---Hypervisor-Setup#ubuntu-configuration)
 #### [Video Link](https://streamable.com/ir0289)
 #### [Daily Work Journal](https://github.com/wAlber47/Tech-Journal/wiki/Daily-Work-Journal:-Milestone-%231)
-##### [Passwords](https://github.com/wAlber47/Tech-Journal/wiki/Passwords:-Milestone-%231)
+##### [Passwords](https://github.com/wAlber47/Tech-Journal/wiki/Passwords:-Bare-Metal)
 
 ***
 
 ### [Milestone #2: Active Directory](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%232)
 - [Subcategories here](google.com)
 - [Subcategories here](google.com)
+#### [Video Link](
+#### [Daily Work Journal](
+#### [Passwords](https://github.com/wAlber47/Tech-Journal/wiki/Passwords:-Bare-Metal)
