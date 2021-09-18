@@ -1,4 +1,4 @@
-### **Main Page for Advanced Topics in Networking**
+### **Main Page for Class Documentation**
 
 ***
 
