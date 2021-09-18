@@ -76,7 +76,7 @@ Out of these things, I won't be making guides for things like setting up the net
 
 #### Installing ADDS+DNS on Powershell
 * `Add-WindowsFeature AD-Domain-Services`
-* `Install-ADDSForest -DomainName alber.local -InstallDNS
+* `Install-ADDSForest -DomainName alber.local -InstallDNS`
 
 #### DNS Configuration
 In order to add the DNS Records for the vCenter server:
