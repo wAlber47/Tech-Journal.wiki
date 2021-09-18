@@ -22,6 +22,6 @@
     * [DNS Configuration](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%232#dns-configuration)
     * [Enabling RDP](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%232#enabling-rdp)
     * [DHCP Configuration](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%232#dhcp-configuration)
-#### [Video Link](
+#### [Video Link](https://streamable.com/rnagli)
 #### [Daily Work Journal](https://github.com/wAlber47/Tech-Journal/wiki/Daily-Work-Journal:-Milestone-%232)
 ##### [Passwords](https://github.com/wAlber47/Tech-Journal/wiki/Passwords:-Bare-Metal)
