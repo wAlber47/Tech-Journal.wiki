@@ -25,3 +25,9 @@
 #### [Video Link](https://streamable.com/rnagli)
 #### [Daily Work Journal](https://github.com/wAlber47/Tech-Journal/wiki/Daily-Work-Journal:-Milestone-%232)
 ##### [Passwords](https://github.com/wAlber47/Tech-Journal/wiki/Passwords:-Bare-Metal)
+
+*** 
+
+### [Milestone #3: vCenter](asdf
+* [Subcategory](
+* [Subcategory](
