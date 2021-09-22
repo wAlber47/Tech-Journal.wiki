@@ -32,6 +32,6 @@
 * [Installing VCSA](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%233-vCenter#installing-vcsa)
 * [Creating Datacenters](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%233-vCenter#creating-datacenters)
 * [Adding Hosts](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%233-vCenter#adding-hosts)
-#### [Video Link](
+#### [Video Link](https://streamable.com/byq2fd)
 #### [Daily Work Journal](https://github.com/wAlber47/Tech-Journal/wiki/Daily-Work-Journal:-Milestone-%233)
 ##### [Passwords](https://github.com/wAlber47/Tech-Journal/wiki/Passwords:-Bare-Metal)
