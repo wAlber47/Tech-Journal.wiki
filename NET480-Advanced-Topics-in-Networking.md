@@ -28,6 +28,6 @@
 
 *** 
 
-### [Milestone #3: vCenter](asdf
+### [Milestone #3: vCenter](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%233-vCenter)
 * [Subcategory](
 * [Subcategory](
