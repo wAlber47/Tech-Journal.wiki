@@ -21,7 +21,7 @@ We should now be able to **log in** as a named **Domain Administrator**.
 
 ![image](https://user-images.githubusercontent.com/31737046/134525188-a7ed6cb3-2238-4897-b0f9-0168f2871ce9.png)
 
-## Licensing vCenter and super4
+## Licensing vCenter and vSphere
 Going to license vCenter and vSphere (super4) in this section of the Milestone.
 
 ### vCenter Licensing
