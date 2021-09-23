@@ -13,7 +13,6 @@
 * [Ubuntu Configuration](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%231---Hypervisor-Setup#ubuntu-configuration)
 #### [Video Link](https://streamable.com/ir0289)
 #### [Daily Work Journal](https://github.com/wAlber47/Tech-Journal/wiki/Daily-Work-Journal:-Milestone-%231)
-##### [Passwords](https://github.com/wAlber47/Tech-Journal/wiki/Passwords:-Bare-Metal)
 
 ***
 
@@ -26,7 +25,6 @@
     * [DHCP Configuration](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%232#dhcp-configuration)
 #### [Video Link](https://streamable.com/rnagli)
 #### [Daily Work Journal](https://github.com/wAlber47/Tech-Journal/wiki/Daily-Work-Journal:-Milestone-%232)
-##### [Passwords](https://github.com/wAlber47/Tech-Journal/wiki/Passwords:-Bare-Metal)
 
 *** 
 
@@ -36,4 +34,3 @@
 * [Adding Hosts](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%233-vCenter#adding-hosts)
 #### [Video Link](https://streamable.com/byq2fd)
 #### [Daily Work Journal](https://github.com/wAlber47/Tech-Journal/wiki/Daily-Work-Journal:-Milestone-%233)
-##### [Passwords](https://github.com/wAlber47/Tech-Journal/wiki/Passwords:-Bare-Metal)
