@@ -44,3 +44,30 @@ Fairly straightforward, follow the steps as follows:
 ![image](https://user-images.githubusercontent.com/31737046/134527121-276e2ab7-baf3-420b-b05b-ecc331289bda.png)
 
 This should prevent the licensing warnings from popping up in the future.
+
+## CentOS 7 Base Image
+We are going to create a CentOS 7 image, similar to how we create a Windows base image.
+
+To start, **download** the `CentOS-7-x86_64-2009.iso` file from rackstation. Place this file within the larger datastore. If an error pops up, open **super4** and attempt the download **again**.
+
+Once it uploads, we are going to create a new virtual machine using this ISO. Name this VM `centos7.2009.base`. Place this Virtual Machine on the **larger datastore***. Set it compatible to **6.5**. Set it to **Linux** and **CentOS 7**.
+
+For the **Hardware Configuration**:
+
+![image](https://user-images.githubusercontent.com/31737046/134530190-f4de15f3-3c14-4f76-8bbb-adecb5ce7944.png)
+
+Double check that **Thin Provisioning** is enabled. Also, make sure that the **CentOS 7** ISO is in the CD Drive and is **connected**. We can now **Finish**.
+
+We'll now **Power On** and follow the installation settings. There are some things to change when setting up the Machine:
+* Installation Source: 16GB Disk
+* Software Selection: Infrastructure Server
+* Set the User as `deployer` and make them an **Administrator**.
+
+After setting that, let installation proceed as normal. **Reboot** when prompted.
+
+Once logged in, go to `nmtui` and select **Connect Automatically**. Then run `yum update -y`. After updated, run `yum clean all` to clear out the yum cache. 
+
+Now that everything is updated, we are going to generalize the system to prepare it.
+
+We will run a `sys-unconfig` command to essentially **sysprep** it. Once this **completes**, (powers off), we'll begin to clone the system. **Before that**, remove the **ISO Image** from the virtual machine and create our **Base Snapshot**.
+
