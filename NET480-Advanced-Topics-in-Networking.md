@@ -1,7 +1,7 @@
 ### **Main Page for Class Documentation**
 
 ![image](https://user-images.githubusercontent.com/31737046/134448788-9f712a9d-30de-4f38-a58a-43960d2b464f.png)
-
+#### [Architecture Inventory](https://github.com/wAlber47/Tech-Journal/wiki/Architecture-Inventory)
 ***
 
 ### [Milestone #1: Hypervisor Setup](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%231---Hypervisor-Setup)
