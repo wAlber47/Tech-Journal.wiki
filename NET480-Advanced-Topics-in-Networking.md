@@ -34,3 +34,11 @@
 * [Adding Hosts](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%233-vCenter#adding-hosts)
 #### [Video Link](https://streamable.com/byq2fd)
 #### [Daily Work Journal](https://github.com/wAlber47/Tech-Journal/wiki/Daily-Work-Journal:-Milestone-%233)
+
+***
+
+### [Milestone #4: vCenter AD Integration, PowerCLI and Linked Clones](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%234:-vCenter-AD-Integration,-PowerCLI-and-Linked-Clones)
+* [Leveraging AD with vSphere](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%234:-vCenter-AD-Integration,-PowerCLI-and-Linked-Clones#leveraging-ad-with-vsphere)
+* [Licensing vCenter and vSphere](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%234:-vCenter-AD-Integration,-PowerCLI-and-Linked-Clones#licensing-vcenter-and-vSphere)
+    * [vCenter Licensing](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%234:-vCenter-AD-Integration,-PowerCLI-and-Linked-Clones#vcenter-licensing)
+    * [vSphere Licensing](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%234:-vCenter-AD-Integration,-PowerCLI-and-Linked-Clones#vsphere)
