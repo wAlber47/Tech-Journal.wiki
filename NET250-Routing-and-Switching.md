@@ -42,7 +42,7 @@
 This program can be used to connect to switches through a console connection.
 1. From **command terminal** on workstation, type `sudo minicom -s`. This will allow you to set the terminal settings to connect to the Cisco switch.
 1. Press "A" to setup which **serial port** to use.  For our systems, it should be `/dev/ttyUSB0`.
-1. Press "E" to change baud rate to 9600
-1. Escape back and press F to turn off hardware flow control
-1. "Save Setup to dfl"
-1. Select Exit - this will take you to the normal minicom session and you should be connected to the switch.
+1. Press "E" to change **Baud Rate** to 9600.
+1. Escape back and press F to turn **off** the **Hardware Flow Control**.
+1. Select **Save Setup to DFL**
+1. Select **Exit** - this will take you to the normal minicom session and you should be connected to the switch.
