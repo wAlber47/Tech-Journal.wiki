@@ -14,7 +14,7 @@
     * [DNS Enumeration Activity](https://github.com/wAlber47/Tech-Journal/wiki/Module-%233-Journal-Entries#dns-enumeration-activity)
         * [Port Scanner](https://github.com/wAlber47/Tech-Journal/wiki/Module-%233-Journal-Entries#port-scanner)
         * [DNS Resolver](https://github.com/wAlber47/Tech-Journal/wiki/Module-%233-Journal-Entries#dns-resolver)
-    * [
+    * [Powershell and DNS](https://github.com/wAlber47/Tech-Journal/blob/master/sec335/mod3/dns-resolver.ps1)
 
 ##### [Reflection](https://github.com/wAlber47/Tech-Journal/wiki/Module-%232-Reflection)
 
