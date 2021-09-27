@@ -71,7 +71,7 @@ Now that everything is updated, we are going to generalize the system to prepare
 
 We will run a `sys-unconfig` command to essentially **sysprep** it. Once this **completes**, (powers off), we'll begin to clone the system. **Before that**, remove the **ISO Image** from the virtual machine and create our **Base Snapshot**.
 
-### Powershell
+## Powershell
 To start out, install **Powershell** onto `xubuntu-wan` using `sudo snap install Powershell --classic`. This will take some time. 
 
 Once installed, to get to Powershell run `pwsh`. 
@@ -92,7 +92,7 @@ Now we will connect to vCenter from the command line:
 
 ![image](https://user-images.githubusercontent.com/31737046/134986190-58a2ac18-5328-41a6-9369-5740e51021bb.png)
 
-### Creating Linked Clones
+## Creating Linked Clones
 We are going to use the **CentOS** base image that we created to create a **linked clone** to run **Fog** off of.
 
 To do this, we follow these commands:
