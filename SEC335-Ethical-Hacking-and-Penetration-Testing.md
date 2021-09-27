@@ -16,6 +16,15 @@
         * [DNS Resolver](https://github.com/wAlber47/Tech-Journal/wiki/Module-%233-Journal-Entries#dns-resolver)
     * [Powershell and DNS](https://github.com/wAlber47/Tech-Journal/blob/master/sec335/mod3/dns-resolver.ps1)
 
+## Module #4: Manual Vulnerability Detection
+* [Journal Entry](https://github.com/wAlber47/Tech-Journal/wiki/Module-%234-Journal-Entries)
+    * [Exploiting Cupcake](https://github.com/wAlber47/Tech-Journal/wiki/Module-%234-Journal-Entries#exploiting-cupcake)
+        * [Determining Services](https://github.com/wAlber47/Tech-Journal/wiki/Module-%234-Journal-Entries#determining-services)
+        * [Nmap to CSV](https://github.com/wAlber47/Tech-Journal/wiki/Module-%234-Journal-Entries#nmap-to-csv)
+        * [Remote Code Execution](https://github.com/wAlber47/Tech-Journal/wiki/Module-%234-Journal-Entries#remote-code-execution)
+        * [Password and Brute Forcing](https://github.com/wAlber47/Tech-Journal/wiki/Module-%234-Journal-Entries#password-and-brute-forcing)
+        * [Privilege Escalation Exploit](https://github.com/wAlber47/Tech-Journal/wiki/Module-%234-Journal-Entries#privilege-escalation-exploit)
+
 ##### [Reflection](https://github.com/wAlber47/Tech-Journal/wiki/Module-%232-Reflection)
 
 
