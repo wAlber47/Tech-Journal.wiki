@@ -71,3 +71,43 @@ Now that everything is updated, we are going to generalize the system to prepare
 
 We will run a `sys-unconfig` command to essentially **sysprep** it. Once this **completes**, (powers off), we'll begin to clone the system. **Before that**, remove the **ISO Image** from the virtual machine and create our **Base Snapshot**.
 
+### Powershell
+To start out, install **Powershell** onto `xubuntu-wan` using `sudo snap install Powershell --classic`. This will take some time. 
+
+Once installed, to get to Powershell run `pwsh`. 
+
+From here, we will install **PowerCLI** using:
+
+* `Install-Module VMWare.PowerCLI -Scope CurrentUser`
+
+This may also take some time. Once it is done we will be able to user PowerCLI from xUbuntu.
+
+![image](https://user-images.githubusercontent.com/31737046/134985816-a683e04c-afd6-428c-9194-ac538da377b3.png)
+
+By default, PowerCLI will look for a valid Certificate from vCenter. Instead of taking the time to set up a certificate authority we run this command:
+* `Set-PowerCLIConfiguration -InvalidCertificateAction Ignore`
+
+Now we will connect to vCenter from the command line:
+* `Connect-VIServer -Server vcenter.alber.local` 
+
+![image](https://user-images.githubusercontent.com/31737046/134986190-58a2ac18-5328-41a6-9369-5740e51021bb.png)
+
+### Creating Linked Clones
+We are going to use the **CentOS** base image that we created to create a **linked clone** to run **Fog** off of.
+
+To do this, we follow these commands:
+1. `$base_vm = Get-VM -Name centos7.2009.base`
+2. `$snapshot = Get-Snapshot -VM $base_vm -Name "Base"`
+3. `$vmhost = Get-VMHost -Name super4.cyber.local`
+4. `$dstore = Get-Datastore datastore2-super4`
+    1. Now we have the variables and can create the new VM.
+5. `$newvm = New-VM -Name "fog" -VM $base_vm -LinkedClone -ReferenceSnapshot $snapshot -VMHost $vmhost -Datastore $dstore`
+
+![image](https://user-images.githubusercontent.com/31737046/134987413-2f8dc715-3d47-4149-ab77-29966d445abd.png)
+
+6. Then follow this to set the Network Adapter:
+![image](https://user-images.githubusercontent.com/31737046/134987643-22e8951b-4bb9-49d4-aa04-b74acf5c9704.png)
+
+7. Finally, run `$newvm | Start-VM` to start the Virtual Machine. 
+
+From here, the steps are complete, last thing is to check that **fog** received a **DHCP address**. As it should have been given `10.0.17.101`.
