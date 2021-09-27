@@ -39,10 +39,12 @@
 
 ### [Milestone #4: vCenter AD Integration, PowerCLI and Linked Clones](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%234:-vCenter-AD-Integration,-PowerCLI-and-Linked-Clones)
 * [Leveraging AD with vSphere](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%234:-vCenter-AD-Integration,-PowerCLI-and-Linked-Clones#leveraging-ad-with-vsphere)
-* [Licensing vCenter and vSphere](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%234:-vCenter-AD-Integration,-PowerCLI-and-Linked-Clones#licensing-vcenter-and-vSphere)
+* [Licensing vCenter & vSphere](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%234:-vCenter-AD-Integration,-PowerCLI-and=-Linked-Clones#licensing-vcenter--vSphere)
     * [vCenter Licensing](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%234:-vCenter-AD-Integration,-PowerCLI-and-Linked-Clones#vcenter-licensing)
     * [vSphere Licensing](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%234:-vCenter-AD-Integration,-PowerCLI-and-Linked-Clones#vsphere)
 * [CentOS 7 Base Image](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%234:-vCenter-AD-Integration,-PowerCLI-and-Linked-Clones#centos-7-base-image)
+* [Powershell & PowerCLI](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%234:-vCenter-AD-Integration,-PowerCLI-and-Linked-Clones#powershell--powercli)
+* [Creating Linked Clones](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%234:-vCenter-AD-Integration,-PowerCLI-and-Linked-Clones#powershell--powercli)
 
 #### [Video Link](
 #### [Daily Work Journal](https://github.com/wAlber47/Tech-Journal/wiki/Daily-Work-Journal:-Milestone-%234)
