@@ -71,7 +71,7 @@ Now that everything is updated, we are going to generalize the system to prepare
 
 We will run a `sys-unconfig` command to essentially **sysprep** it. Once this **completes**, (powers off), we'll begin to clone the system. **Before that**, remove the **ISO Image** from the virtual machine and create our **Base Snapshot**.
 
-## Powershell
+## Powershell & PowerCLI
 To start out, install **Powershell** onto `xubuntu-wan` using `sudo snap install Powershell --classic`. This will take some time. 
 
 Once installed, to get to Powershell run `pwsh`. 
