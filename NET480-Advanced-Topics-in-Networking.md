@@ -46,5 +46,5 @@
 * [Powershell & PowerCLI](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%234:-vCenter-AD-Integration,-PowerCLI-and-Linked-Clones#powershell--powercli)
 * [Creating Linked Clones](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%234:-vCenter-AD-Integration,-PowerCLI-and-Linked-Clones#powershell--powercli)
 
-#### [Video Link](
+#### [Video Link](https://streamable.com/ttomir)
 #### [Daily Work Journal](https://github.com/wAlber47/Tech-Journal/wiki/Daily-Work-Journal:-Milestone-%234)
