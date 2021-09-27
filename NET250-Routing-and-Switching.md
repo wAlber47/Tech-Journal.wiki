@@ -36,7 +36,7 @@
 * `interface range fastEthernet <port-ranges>` + `spanning-tree portfast` - set up PortFast on a switch
 
 ## Packet Tracer
-* Simulation mode can be triggered in the bottom right corner, the filters can be adjusted to display only the packets that you wish to see displayed within the model.
+* **Simulation** mode can be triggered in the **bottom right corner**, the **filters** can be adjusted to display only the packets that you wish to see displayed within the model.
 
 ## Minicom Configurations/Use
 This program can be used to connect to switches through a console connection.
