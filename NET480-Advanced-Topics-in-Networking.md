@@ -1,6 +1,6 @@
 ### **Main Page for Class Documentation**
 
-![image](https://user-images.githubusercontent.com/31737046/134448788-9f712a9d-30de-4f38-a58a-43960d2b464f.png)
+![image](https://user-images.githubusercontent.com/31737046/135001066-70f59597-4221-476e-92f7-52e448a01f9e.png)
 #### [Architecture Inventory](https://github.com/wAlber47/Tech-Journal/wiki/Architecture-Inventory)
 ***
 
