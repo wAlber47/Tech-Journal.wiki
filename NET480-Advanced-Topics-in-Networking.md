@@ -62,4 +62,4 @@
     * [Setting Firewall Rules](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%235:-Fog#setting-firewall-rules)
     * [Permissions Configuration](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%235:-Fog#setting-firewall-rules)
 #### [Video Link](
-#### [Daily Work Journal](
+#### [Daily Work Journal](https://github.com/wAlber47/Tech-Journal/wiki/Daily-Work-Journal:-Milestone-%235)
