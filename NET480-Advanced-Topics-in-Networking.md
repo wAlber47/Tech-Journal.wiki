@@ -48,3 +48,14 @@
 
 #### [Video Link](https://streamable.com/ttomir)
 #### [Daily Work Journal](https://github.com/wAlber47/Tech-Journal/wiki/Daily-Work-Journal:-Milestone-%234)
+
+***
+
+### [Milestone #5: Fog](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%235:-Fog)
+* [Configuring Machine for Fog](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%235:-Fog#configuring-machine-for-fog)
+    * [Creating Fog Account](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%235:-Fog#creating-fog-account)
+    * [Setting Hostname](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%235:-Fog#setting-hostname)
+    * [Static IP Addressing](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%235:-Fog#static-ip-addressing)
+    * [Adding DNS Records](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%235:-Fog#adding-dns-records)
+    * [Second Disk Configuration](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%235:-Fog#second-disk-configuration)
+* [Installing Fog](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%235:-Fog#second-disk-configuration)
