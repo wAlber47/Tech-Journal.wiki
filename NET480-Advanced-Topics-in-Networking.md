@@ -59,3 +59,7 @@
     * [Adding DNS Records](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%235:-Fog#adding-dns-records)
     * [Second Disk Configuration](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%235:-Fog#second-disk-configuration)
 * [Installing Fog](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%235:-Fog#second-disk-configuration)
+    * [Setting Firewall Rules](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%235:-Fog#setting-firewall-rules)
+    * [Permissions Configuration](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%235:-Fog#setting-firewall-rules)
+#### [Video Link](
+#### [Daily Work Journal](
