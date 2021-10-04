@@ -25,7 +25,10 @@
         * [Password and Brute Forcing](https://github.com/wAlber47/Tech-Journal/wiki/Module-%234-Journal-Entries#password-and-brute-forcing)
         * [Privilege Escalation Exploit](https://github.com/wAlber47/Tech-Journal/wiki/Module-%234-Journal-Entries#privilege-escalation-exploit)
 
-##### [Reflection](https://github.com/wAlber47/Tech-Journal/wiki/Module-%232-Reflection)
+## Module #5: Password Guessing
+* [Journal Entry](https://github.com/wAlber47/Tech-Journal/wiki/Module-%235-Journal-Entries)
+
+##### [Reflection](https://github.com/wAlber47/Tech-Journal/wiki/Reflections)
 
 
 ### [NMAP Cheat Sheet](https://github.com/wAlber47/Tech-Journal/wiki/NMAP-Cheat-Sheet)
