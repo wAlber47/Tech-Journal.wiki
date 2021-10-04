@@ -1,3 +1,15 @@
+**10/4/2021**: For the reflection aspect of this week, there were some given questions in the lab:
+* Are your own passwords guessable?
+    * For the most part, I would say no, however when I make throwaway accounts or an account for something that isn't of the upmost importance they are probably guessable.
+* Are they repeated over multiple systems and services?
+    * Yeah, I think that most people do this, and definitely is the worst aspect of my password crafting. The worst part is, is that I have LastPass set up and on my browser. If it was just my PC and maybe one other that I worked on, then I would probably be better. But having to install the add-on and login for every computer I'm on on campus gets tedious.
+* Are they included in lists such as `rockyou.txt`?  
+    * After looking through, I couldn't find any of my passwords or anything similar on `rockyou.txt`.
+* How can you improve your password tradecraft?
+    * Easiest way I can think would be to make them longer, I keep them pretty complex but normally don't go over ten or twelve characters.
+* What are you doing right?
+    * Using the password manager is a step in the right direction, but should be more thoroughly implemented.
+***
 **9/27/2021**: The lab based on exploiting cupcake was really interesting and enjoyable. The only part I didn't like was the final part about privilege escalation. The reason I liked the other pieces of the lab so much is because they were self guided, whereas this last piece was just sort of following a video for 15 minutes. It makes sense as the exploit is probably more advanced than I would've figured out. But overall, I think my favorite piece of the lab was using Hydra as it's something that I've never used before. 
 ***
 **9/14/2021**: Starting with the DNS module definitely took a step in more tough territory for me. The overall structure of this first DNS Enumeration activity seemed to be lesser than that of past labs. In addition to this, a lot of the concepts got more complicated as well, (grep, cut, bash). Some of the hardest parts of this lab for me came with the grep'ing and cutting of output.
