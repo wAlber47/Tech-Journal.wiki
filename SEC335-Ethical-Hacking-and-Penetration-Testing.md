@@ -31,7 +31,7 @@
     * [RSMangler](https://github.com/wAlber47/Tech-Journal/wiki/Module-%235-Journal-Entries#rsmangler)
     * [Hydra](https://github.com/wAlber47/Tech-Journal/wiki/Module-%235-Journal-Entries#hydra)
 
-##### [Reflection](https://github.com/wAlber47/Tech-Journal/wiki/Reflections)
+#### [Reflection](https://github.com/wAlber47/Tech-Journal/wiki/Reflections)
 
 
 ### [NMAP Cheat Sheet](https://github.com/wAlber47/Tech-Journal/wiki/NMAP-Cheat-Sheet)
