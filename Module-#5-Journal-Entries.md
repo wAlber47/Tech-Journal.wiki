@@ -23,3 +23,7 @@ When combining this with the custom word lists that we created earlier, it they 
 As I was comfortable with it and wanted to get a little more experience, I chose Hydra for this section. The use case is almost exactly the same as [here](https://github.com/wAlber47/Tech-Journal/wiki/Module-%234-Journal-Entries#password-and-brute-forcing). 
 
 The one difference being that instead of using `ssh`, we used the `http-get` flag when specifying the type at the end of the command. 
+
+## Issues
+* SSH brute forcing took some time, could refine my word lists to shorten this.
+* 
