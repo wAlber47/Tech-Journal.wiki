@@ -28,6 +28,37 @@
 * `telnet <switch-ip>` - used for telnet connections (must do previous above commands)
 * `ssh -l <username> <switch-ip>` - used for SSH connections (must do previous above commands)
 
+#### Resetting Switch to Factory Default
+1. Hold the mode button until the switch begins to reset. From there you will get a message stating: 
+```
+The system has been interrupted prior to initializing the
+flash filesystem.  The following commands will initialize
+the flash filesystem, and finish loading the operating
+system software:
+flash_init
+load_helper
+boot
+switch:
+```
+1. This means you are in recovery mode, from here you will need to flash the switch so you can use the configuration files. Use `flash_init` to do this.
+1. From here, we will delete the configuration files so that it must restart with default commands.
+    * `del flash:config.txt`
+    * `del flash:vlan.dat`
+    * `boot`
+1. Switch should then boot to it's factory settings.
+
+#### Password Recovery
+1. Similar to resetting switch, enter **recovery mode**. 
+1. This time, we **do not** want to **delete** the configuration files. Instead, **rename** `config.txt` with:
+    * `rename flash:config.txt flash:config.old`
+1. We should now be able to access the switch after booting, but have no configuration loaded.
+1. In order to load the configuration, we will rename the configuration back to the old configuration.
+    * `rename flash:config.old flash:config.txt`
+    * `copy flash:config.txt system:running:config`
+1. We can now overwrite current unknown passwords using:
+    * `enable secret <password>` for existing secret password
+    * `line con 0` + `password <password>` for existing console password
+
 ## Spanning Tree Protocol Information
 * `show spanning tree` - show's spanning tree information
 * `show spanning-tree detail` - more detailed spanning tree information (root bridge can be found this way)
