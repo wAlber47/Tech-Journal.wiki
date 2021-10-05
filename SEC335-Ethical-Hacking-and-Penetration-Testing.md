@@ -27,7 +27,7 @@
 
 ## Module #5: Password Guessing
 * [Journal Entry](https://github.com/wAlber47/Tech-Journal/wiki/Module-%235-Journal-Entries)
-    * [Using CEWL](https://github.com/wAlber47/Tech-Journal/wiki/Module-%235-Journal-Entries#cewl)
+    * [CEWL](https://github.com/wAlber47/Tech-Journal/wiki/Module-%235-Journal-Entries#cewl)
     * [RSMangler](https://github.com/wAlber47/Tech-Journal/wiki/Module-%235-Journal-Entries#rsmangler)
     * [Hydra](https://github.com/wAlber47/Tech-Journal/wiki/Module-%235-Journal-Entries#hydra)
 
