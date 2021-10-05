@@ -38,7 +38,7 @@
 * [Journal Entry](https://github.com/wAlber47/Tech-Journal/wiki/Module-%236-Journal-Entries)
     * [
 
-#### [Reflection](https://github.com/wAlber47/Tech-Journal/wiki/Reflections)
+#### [Reflection 🤔 ](https://github.com/wAlber47/Tech-Journal/wiki/Reflections)
 #### [Loot 🥇](https://github.com/wAlber47/Tech-Journal/wiki/Loot)
 
 ### [NMAP Cheat Sheet](https://github.com/wAlber47/Tech-Journal/wiki/NMAP-Cheat-Sheet)
