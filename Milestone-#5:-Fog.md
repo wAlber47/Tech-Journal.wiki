@@ -72,4 +72,6 @@ Once all the services are entered, run `sudo firewall-cmd --reload`.
 We also need to **change the permissions** using `chmod -R 775 /images` & `chown root:fogproject -R /images` so that they can be accessed by Fog.
 ![image](https://user-images.githubusercontent.com/31737046/135480927-210c8c73-57aa-42a6-b2d3-86c2dd8bb6cc.png)
 
-Now that all of this is complete, we can proceed with the installation.
+Now that all of this is complete, we can proceed with the installation. Head to the **web portal** at `10.0.17.5` and follow those steps. Once you get to the login screen, head back to the terminal and proceed. This should have you set a username and password. Once the installation finishes, head back to the web portal and log in. Make sure all the graphs are **green** before proceeding.
+
+
