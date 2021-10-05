@@ -36,9 +36,15 @@
 
 ## Module #6: Password Cracking 🔒 
 * [Journal Entry](https://github.com/wAlber47/Tech-Journal/wiki/Module-%236-Journal-Entries)
-    * [
+    * [Cracking Administrator Account](https://github.com/wAlber47/Tech-Journal/wiki/Module-%236-Journal-Entries#cracking-administrator-account)
+    * [Shadow File](https://github.com/wAlber47/Tech-Journal/wiki/Module-%236-Journal-Entries#shadow-file)
+        * [Basics](https://github.com/wAlber47/Tech-Journal/wiki/Module-%236-Journal-Entries#basics)
+        * [Working with Shadow](https://github.com/wAlber47/Tech-Journal/wiki/Module-%236-Journal-Entries#working-with-shadow)
+    * [John the Ripper](https://github.com/wAlber47/Tech-Journal/wiki/Module-%236-Journal-Entries#john-the-ripper)
+    * [Hashcat](https://github.com/wAlber47/Tech-Journal/wiki/Module-%236-Journal-Entries#hashcat)
 
 #### [Reflection 🤔 ](https://github.com/wAlber47/Tech-Journal/wiki/Reflections)
 #### [Loot 🥇](https://github.com/wAlber47/Tech-Journal/wiki/Loot)
 
-### [NMAP Cheat Sheet](https://github.com/wAlber47/Tech-Journal/wiki/NMAP-Cheat-Sheet)
+### [NMAP Cheat Sheet 👁️](https://github.com/wAlber47/Tech-Journal/wiki/NMAP-Cheat-Sheet)
+### [JTR Cheat Sheet 🔪](https://countuponsecurity.files.wordpress.com/2016/09/jtr-cheat-sheet.pdf)
