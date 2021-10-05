@@ -4,7 +4,7 @@
 #### [Architecture Inventory](https://github.com/wAlber47/Tech-Journal/wiki/Architecture-Inventory)
 ***
 
-### [Milestone #1: Hypervisor Setup](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%231---Hypervisor-Setup)
+### [Milestone #1: Hypervisor Setup 👷](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%231---Hypervisor-Setup)
 * [EXSi Install](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%231---Hypervisor-Setup#exsi-install)
 * [EXSi Configuration](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%231---Hypervisor-Setup#exsi-configuration)
 * [Uploading Initial ISOs](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%231---Hypervisor-Setup#uploading-initial-isos)
@@ -16,7 +16,7 @@
 
 ***
 
-### [Milestone #2: Active Directory](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%232)
+### [Milestone #2: Active Directory 📁](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%232)
 * [Server 2019 Creation](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%232#server19-creation)
 * [Deploying Active Directory](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%232#deploying-active-directory)
     * [Installing ADDS+DNS](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%232#installing-addsdns-on-powershell)
@@ -28,7 +28,7 @@
 
 *** 
 
-### [Milestone #3: vCenter](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%233-vCenter)
+### [Milestone #3: vCenter 🎯](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%233-vCenter)
 * [Installing VCSA](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%233-vCenter#installing-vcsa)
 * [Creating Datacenters](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%233-vCenter#creating-datacenters)
 * [Adding Hosts](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%233-vCenter#adding-hosts)
@@ -37,7 +37,7 @@
 
 ***
 
-### [Milestone #4: vCenter AD Integration, PowerCLI and Linked Clones](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%234:-vCenter-AD-Integration,-PowerCLI-and-Linked-Clones)
+### [Milestone #4: vCenter AD Integration, PowerCLI and Linked Clones 🔋 ](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%234:-vCenter-AD-Integration,-PowerCLI-and-Linked-Clones)
 * [Leveraging AD with vSphere](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%234:-vCenter-AD-Integration,-PowerCLI-and-Linked-Clones#leveraging-ad-with-vsphere)
 * [Licensing vCenter & vSphere](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%234:-vCenter-AD-Integration,-PowerCLI-and=-Linked-Clones#licensing-vcenter--vSphere)
     * [vCenter Licensing](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%234:-vCenter-AD-Integration,-PowerCLI-and-Linked-Clones#vcenter-licensing)
@@ -51,7 +51,7 @@
 
 ***
 
-### [Milestone #5: Fog](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%235:-Fog)
+### [Milestone #5: Fog ☁️ ](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%235:-Fog)
 * [Configuring Machine for Fog](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%235:-Fog#configuring-machine-for-fog)
     * [Creating Fog Account](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%235:-Fog#creating-fog-account)
     * [Setting Hostname](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%235:-Fog#setting-hostname)
