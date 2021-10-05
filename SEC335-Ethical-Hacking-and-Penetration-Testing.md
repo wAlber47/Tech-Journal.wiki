@@ -31,6 +31,10 @@
     * [RSMangler](https://github.com/wAlber47/Tech-Journal/wiki/Module-%235-Journal-Entries#rsmangler)
     * [Hydra](https://github.com/wAlber47/Tech-Journal/wiki/Module-%235-Journal-Entries#hydra)
 
+## Module #6: Password Cracking
+* [Journal Entry](https://github.com/wAlber47/Tech-Journal/wiki/Module-%236-Journal-Entries)
+    * [
+
 #### [Reflection](https://github.com/wAlber47/Tech-Journal/wiki/Reflections)
 
 
