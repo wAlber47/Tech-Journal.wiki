@@ -1,3 +1,5 @@
+**10/5/2021**: I've worked with John the Ripper in the past, just messing around, however I've never worked with Hashcat. It definitely seems like it has a lot of options than that of JTR. I'm curious to see how much faster than JTR it is. As of now, it does not seem to be going at a speed that's comparable to JTR. I think when it comes to password managers and generators, you really have to research into their methodologies. Whether it's how they are storing the passwords or just the encryption method in general. Even though these passwords aren't the most secure, they still are passwords at the end of the day. These tools cracked them in really no time at all in the grand scheme of them. From a quick search, it seems like LastPass uses AES encryption, which is much more secure than that of SHA512. Seems like that's a good one to continue using.
+***
 **10/4/2021**: For the reflection aspect of this week, there were some given questions in the lab:
 * Are your own passwords guessable?
     * For the most part, I would say no, however when I make throwaway accounts or an account for something that isn't of the upmost importance they are probably guessable.
