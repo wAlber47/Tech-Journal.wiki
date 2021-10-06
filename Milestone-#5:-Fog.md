@@ -137,5 +137,7 @@ Once the process finishes, we can select **Boot from Hard Disk**, and `xubuntu` 
 **This piece of the Wiki will hold the screenshots and deliverables for going through the base vm creation, fog capture and deploy process. The Operating System that I will be using is Windows 10.**
 
 ✅ Created Windows 10 VM
+
 ✅ Sys-Prepped the Machine
-✅ 
+
+✅ Captured by Fog
