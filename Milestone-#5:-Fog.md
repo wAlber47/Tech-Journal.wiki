@@ -93,8 +93,8 @@ For this piece, we will be extracting the snapshots that we created when initial
     1. `linkedname = "{0}.linked" -f $vm.name`
 6. To **create** the linked clone, run `$linkedvm = New-VM -LinkedClone -Name $linkedname -VM $vm -ReferenceSnapshot $snapshot -VMHost $vhost -Datastore $ds`.
 7. Now that we've gotten the base in a linked clone, we want to separate this link to create a standalone VM. Use `$newvm = New-VM -name "uxubuntu-20.04-base" -VM $linkedvm -VMHost $vhost -Datastore $ds`, this should run and then create the new VM. 
-8. Then give the VM a snapshot with `$newvm | New-Snapshot -Name "Base", as it will come with none.
-9. Finally, we **remove** the **linked VM** as that was just a temporary step to create the base virtual machine. Use `$linkedvm | Remove-VM.
+8. Then give the VM a snapshot with `$newvm | New-Snapshot -Name "Base"`, as it will come with none.
+9. Finally, we **remove** the **linked VM** as that was just a temporary step to create the base virtual machine. Use `$linkedvm | Remove-VM`.
 
 ## Setting Capture Target
 The steps for creating the capture target we want, are almost exactly similar to [here](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%234:-vCenter-AD-Integration,-PowerCLI-and-Linked-Clones#creating-linked-clones). When we created a linked clone for the Fog virtual machine, the only switch is the `$base_vm` should point to the `xubuntu-20.04-base`. Also, the name should be `xubuntu-capture-target`.
