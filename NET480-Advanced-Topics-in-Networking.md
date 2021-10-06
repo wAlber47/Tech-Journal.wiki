@@ -61,5 +61,13 @@
 * [Installing Fog](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%235:-Fog#second-disk-configuration)
     * [Setting Firewall Rules](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%235:-Fog#setting-firewall-rules)
     * [Permissions Configuration](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%235:-Fog#setting-firewall-rules)
+    * [Setting DHCP Options](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%235:-Fog#setting-dhcp-options)
+* [Fog Capture and Deploy](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%235:-Fog#fog-capture-and-deploy)
+    * [Extracting Base Image](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%235:-Fog#extracting-base-image)
+    * [Setting Capture Target](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%235:-Fog#setting-capture-target)
+    * [Capturing Image](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%235:-Fog#capturing-image)
+    * [Deploying Image](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%235:-Fog#deploying-image)
+* [Another OS Creation](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%235:-Fog#another-os-creation)
+
 #### [Video Link](
 #### [Daily Work Journal](https://github.com/wAlber47/Tech-Journal/wiki/Daily-Work-Journal:-Milestone-%235)
