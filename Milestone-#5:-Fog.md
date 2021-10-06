@@ -49,6 +49,7 @@ We will use the source version of Fog directly from GitHub. Can be found [here](
 1. Then **clone** the **Fog** repository using `git clone https://github.com/FOGProject/fogproject.git`.
 1. We should **turn off** SELinux as Fog does not get along with this service.
     1. Edit `/etc/selinux/config`, change `SELINUX=enforcing` to `SELINUX=permissive`.
+
 ![image](https://user-images.githubusercontent.com/31737046/135476693-b7c6093f-cdb9-47d6-a33f-f56e18b22eea.png)
 
 1. In addition to this, **instead** of turning off the firewall, we will **create rules** to allow the services we need. 
