@@ -76,12 +76,13 @@ We also need to **change the permissions** using `chmod -R 775 /images` & `chown
 
 Now that all of this is complete, we can proceed with the installation. Head to the **web portal** at `10.0.17.5` and follow those steps. Once you get to the login screen, head back to the terminal and proceed. This should have you set a username and password. Once the installation finishes, head back to the web portal and log in. Make sure all the graphs are **green** before proceeding.
 
-## Setting DHCP Options
+### Setting DHCP Options
 On our **domain controller**, we need to configure DHCP options so that we can PXE boot onto machines. This can be done by going to **Scope Options** -> **Configure Options...**, and then setting them as follows:
 
 ![image](https://user-images.githubusercontent.com/31737046/136194815-f149e216-5a95-4bb4-8fd7-319573968718.png)
 
-## Extracting Base Image
+## Fog Capture and Deploy
+### Extracting Base Image
 For this piece, we will be extracting the snapshots that we created when initially setting up our virtual machines, specifically for `xubuntu-wan`. 
 
 1. To start, open **CMD** and invoke powershell with `pwsh`.
@@ -97,10 +98,10 @@ For this piece, we will be extracting the snapshots that we created when initial
 8. Then give the VM a snapshot with `$newvm | New-Snapshot -Name "Base"`, as it will come with none.
 9. Finally, we **remove** the **linked VM** as that was just a temporary step to create the base virtual machine. Use `$linkedvm | Remove-VM`.
 
-## Setting Capture Target
+### Setting Capture Target
 The steps for creating the capture target we want, are almost exactly similar to [here](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%234:-vCenter-AD-Integration,-PowerCLI-and-Linked-Clones#creating-linked-clones). When we created a linked clone for the Fog virtual machine, the only switch is the `$base_vm` should point to the `xubuntu-20.04-base`. Also, the name should be `xubuntu-capture-target`.
 
-## Capturing Image
+### Capturing Image
 Before we start capturing the image and sending it to Fog, we want to prepare Fog for this process. To start, log into Fog at `https://fog/fog`. Navigate to "Images", then "Create New Image". Configure the settings as follows, everything else can be left to default:
 
 ![image](https://user-images.githubusercontent.com/31737046/136199433-d88d5fb8-1712-4ae3-803f-592b43c1c49d.png)
@@ -121,7 +122,7 @@ Now head back to **vCenter**, make sure the boot options are set, and then power
 
 This will run for a while, then we should be able to see our virtual machine within Fog. Once this is done, we can remove the `xubuntu-capture-target` virtual machine. 
 
-## Deploying Image
+### Deploying Image
 Now that the image is uploaded to our Fog server, we can pull it down when we want to create new Virtual Machines. 
 
 In order to test this, we are going to create a new VM titled `xubuntu-deploy`. Place this on **Datastore2**, set **ESXi to 6.5**, OS to **Ubuntu Linux (64-bit)**, **2GB RAM**, hard drive **31GB**, place on **480-WAN**, and make sure to **thin provision** the hard drive.
