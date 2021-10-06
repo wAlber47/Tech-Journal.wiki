@@ -99,8 +99,6 @@ For this piece, we will be extracting the snapshots that we created when initial
 ## Setting Capture Target
 The steps for creating the capture target we want, are almost exactly similar to [here](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%234:-vCenter-AD-Integration,-PowerCLI-and-Linked-Clones#creating-linked-clones). When we created a linked clone for the Fog virtual machine, the only switch is the `$base_vm` should point to the `xubuntu-20.04-base`. Also, the name should be `xubuntu-capture-target`.
 
-https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%234:-vCenter-AD-Integration,-PowerCLI-and-Linked-Clones#creating-linked-clones
-
 ## Capturing Image
 Before we start capturing the image and sending it to Fog, we want to prepare Fog for this process. To start, log into Fog at `https://fog/fog`. Navigate to "Images", then "Create New Image". Configure the settings as follows, everything else can be left to default:
 
