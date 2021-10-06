@@ -5,7 +5,7 @@
 - [Passive Reconnaissance Assignment](https://github.com/wAlber47/Tech-Journal/blob/master/sec335/mod1/Passive%20Reconnaissance.pdf)
 
 ## Module #2: Active Recon 🔎  
-* [Journal Entry](https://github.com/wAlber47/Tech-Journal/wiki/Module-%232-Journal-Entry#host-discovery-activity)
+* [Journal Entry](https://github.com/wAlber47/Tech-Journal/wiki/Module-%232-Journal-Entry)
     * [Host Discovery Activity](https://github.com/wAlber47/Tech-Journal/wiki/Module-%232-Journal-Entry#host-discovery-activity)
         * [Using One Liners](https://github.com/wAlber47/Tech-Journal/wiki/Module-%232-Journal-Entry#using-one-liners)
         * [Using NMAP](https://github.com/wAlber47/Tech-Journal/wiki/Module-%232-Journal-Entry#using-one-liners)
