@@ -134,10 +134,24 @@ Our capture image should pop up, and that should be selected. Deploying this ima
 Once the process finishes, we can select **Boot from Hard Disk**, and `xubuntu` should boot up. 
 
 ## Another OS Creation
-**This piece of the Wiki will hold the screenshots and deliverables for going through the base vm creation, fog capture and deploy process. The Operating System that I will be using is Windows 10.**
+**This piece of the Wiki will hold the screenshots and deliverables for going through the base vm creation, fog capture and deploy process.**
 
-✅ Created Windows 10 VM
+**The Operating System that I will be using is Windows 10.**
+
+✅ Created Windows 10 Base VM
 
 ✅ Sys-Prepped the Machine
 
 ✅ Captured by Fog
+
+![image](https://user-images.githubusercontent.com/31737046/136203488-a86cdd86-0aaf-4d52-bdc0-f390cd81b8a3.png)
+
+![image](https://user-images.githubusercontent.com/31737046/136210889-7b4ef80d-0a44-45d6-a0cf-dc0987e4a7ba.png)
+
+✅ Deployed Workstation VM (wks1) to Domain using Windows 10 Fog Capture
+
+![image](https://user-images.githubusercontent.com/31737046/136211678-9d9b02b3-293d-412a-b26f-874a7be96fb9.png)
+
+✅ Booted wks1 to Windows 10 Successfully
+
+![image](https://user-images.githubusercontent.com/31737046/136212665-5efb1cc8-32b6-4823-953d-a1e10579189b.png)
