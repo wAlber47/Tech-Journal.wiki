@@ -69,5 +69,5 @@
     * [Deploying Image](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%235:-Fog#deploying-image)
 * [Another OS Creation](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%235:-Fog#another-os-creation)
 
-#### [Video Link](
+#### [Video Link](https://streamable.com/dcljq1)
 #### [Daily Work Journal](https://github.com/wAlber47/Tech-Journal/wiki/Daily-Work-Journal:-Milestone-%235)
