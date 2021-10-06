@@ -88,7 +88,7 @@ For this piece, we will be extracting the snapshots that we created when initial
 3. Initialize our `$vm` variable with `$vm = Get-VM -Name xubuntu-wan`.
 4. Next, we will carve out the snapshot with `$snapshot = Get-Snapshot -VM $vm -Name "Base".
 5. To use this, we are going to **create another linked clone**. But before we do that, we need to create some **base variables** to be used in the process:
-    1. `$vhost = Get-VMHost -Name "super4.cyber.local"
+    1. `$vhost = Get-VMHost -Name "super4.cyber.local"`
     1. `$ds = Get-Datastore -Name "datastore2-super4"`
     1. `linkedname = "{0}.linked" -f $vm.name`
 6. To **create** the linked clone, run `$linkedvm = New-VM -LinkedClone -Name $linkedname -VM $vm -ReferenceSnapshot $snapshot -VMHost $vhost -Datastore $ds`.
