@@ -6,4 +6,5 @@
 | xubuntu-WAN | 480-WAN | 10.0.17.100 | [Link to Guide](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%231---Hypervisor-Setup#ubuntu-configuration) | n/a |
 | dc1 | 480-WAN | 10.0.17.4 | [Link to Guide](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%232#server19-creation) | Hosts `alber.local` |
 | vcenter | 480-WAN | 10.0.17.3 | [Link to Guide](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%233-vCenter) | n/a |
+| fog | 480-WAN | 10.0.17.5 | [Link to Guide](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%235:-Fog) | n/a |
 
