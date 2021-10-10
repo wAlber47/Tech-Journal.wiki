@@ -54,5 +54,5 @@ Just like with JTR, we utilized `rockyou.txt` to help crack the password. Our sy
 ![image](https://user-images.githubusercontent.com/31737046/136049845-87976027-3f65-4bd1-9d79-ec60f135768a.png)
 
 Although not as nicely formatted, [here](https://hashcat.net/wiki/doku.php?id=hashcat) is a cheat sheet for Hashcat that can be used in the future in order to perform brute force attacks with the tool.
-`
-One mor eimportant this to know about the tool, Hashcat uses the `-m` flag to specify the hash type. For our case, we used "1800" which related to "SHA512". The entire list of these flags can be found [here](https://hashcat.net/wiki/doku.php?id=hashcat). Remember, the hash type can be found within the contents of `/etc/shadow`.
+
+One more important this to know about the tool, Hashcat uses the `-m` flag to specify the hash type. For our case, we used "1800" which related to "SHA512". The entire list of these flags can be found [here](https://hashcat.net/wiki/doku.php?id=hashcat). Remember, the hash type can be found within the contents of `/etc/shadow`.
