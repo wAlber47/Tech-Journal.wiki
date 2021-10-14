@@ -37,7 +37,7 @@
 
 ***
 
-### [Milestone #4: vCenter AD Integration, PowerCLI and Linked Clones 🔋 ](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%234:-vCenter-AD-Integration,-PowerCLI-and-Linked-Clones)
+### [Milestone #4: vCenter AD Integration, PowerCLI and Linked Clones 🔋](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%234:-vCenter-AD-Integration,-PowerCLI-and-Linked-Clones)
 * [Leveraging AD with vSphere](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%234:-vCenter-AD-Integration,-PowerCLI-and-Linked-Clones#leveraging-ad-with-vsphere)
 * [Licensing vCenter & vSphere](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%234:-vCenter-AD-Integration,-PowerCLI-and=-Linked-Clones#licensing-vcenter--vSphere)
     * [vCenter Licensing](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%234:-vCenter-AD-Integration,-PowerCLI-and-Linked-Clones#vcenter-licensing)
@@ -68,6 +68,9 @@
     * [Capturing Image](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%235:-Fog#capturing-image)
     * [Deploying Image](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%235:-Fog#deploying-image)
 * [Another OS Creation](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%235:-Fog#another-os-creation)
-
 #### [Video Link](https://streamable.com/dcljq1)
 #### [Daily Work Journal](https://github.com/wAlber47/Tech-Journal/wiki/Daily-Work-Journal:-Milestone-%235)
+
+***
+### [Milestone #6: PowerCLI and 480utils 🔧](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%236-PowerCLI-and-480utils)
+* test
