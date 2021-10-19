@@ -43,6 +43,9 @@
     * [John the Ripper](https://github.com/wAlber47/Tech-Journal/wiki/Module-%236-Journal-Entries#john-the-ripper)
     * [Hashcat](https://github.com/wAlber47/Tech-Journal/wiki/Module-%236-Journal-Entries#hashcat)
 
+## Module #7: Exploiting Pippin 🍃
+* [Journal Entry](https://github.com/wAlber47/Tech-Journal/wiki/Module-%237-Journal-Entries)
+
 #### [Reflection 🤔 ](https://github.com/wAlber47/Tech-Journal/wiki/Reflections)
 #### [Loot 🥇](https://github.com/wAlber47/Tech-Journal/wiki/Loot)
 
