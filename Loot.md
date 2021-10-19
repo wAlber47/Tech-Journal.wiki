@@ -16,3 +16,4 @@
 | root           | pippintook   | mw_db   | 10.0.5.25 | 7-1 |
 | peregrin.took  | pippintook   | ssh     | 10.0.5.25 | 7-1 |
 | Admin          | palentir     | mw      | 10.0.5.25 | 7-1 |
+| Admin          | pass1234     | ssh     | 10.0.5.25 | 7-1 |
