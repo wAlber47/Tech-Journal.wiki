@@ -62,6 +62,6 @@ At first, the syntax reminded me of a shadow file, but there are some difference
 
 ![image](https://user-images.githubusercontent.com/31737046/137952828-7257e116-2fb7-4c53-8d1b-97c91fd379d4.png)
 
-I was able to successfully crack the password using hashcat which can be seen here:
+I was able to successfully crack the hash using hashcat which can be seen here:
 
-<insert image of crack here>
+![image](https://user-images.githubusercontent.com/31737046/137974733-989b6766-4729-4752-b43f-4633bc75c784.png)
