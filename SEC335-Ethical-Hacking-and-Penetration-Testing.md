@@ -45,6 +45,10 @@
 
 ## Module #7: Exploiting Pippin 🍃
 * [Journal Entry](https://github.com/wAlber47/Tech-Journal/wiki/Module-%237-Journal-Entries)
+    * [Active Recon](https://github.com/wAlber47/Tech-Journal/wiki/Module-%237-Journal-Entries#active-recon)
+    * [Remote Code Execution](https://github.com/wAlber47/Tech-Journal/wiki/Module-%237-Journal-Entries#remote-code-execution)
+    * [Accessing Pippin](https://github.com/wAlber47/Tech-Journal/wiki/Module-%237-Journal-Entries#accessing-pippin)
+    * [Elevating to Root](https://github.com/wAlber47/Tech-Journal/wiki/Module-%237-Journal-Entries#elevating-to-root)
 
 #### [Reflection 🤔 ](https://github.com/wAlber47/Tech-Journal/wiki/Reflections)
 #### [Loot 🥇](https://github.com/wAlber47/Tech-Journal/wiki/Loot)
