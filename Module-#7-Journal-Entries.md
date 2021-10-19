@@ -66,7 +66,9 @@ I was able to successfully crack the hash using hashcat which can be seen here:
 
 ![image](https://user-images.githubusercontent.com/31737046/137974733-989b6766-4729-4752-b43f-4633bc75c784.png)
 
-Although I had this password, I was unable to use it to elevate to root on the machine, but not able to log into the MediaWiki account. I got the hash again and re-ran the hashcat crack. This was the result the second time:
+This allowed me to log into the machine, elevate to root using `su` and get the root flag from the root's home directory.
+
+Although I had this password, I wasn't able to log into the MediaWiki account. I got the hash again and re-ran the hashcat crack. This was the result the second time:
 
 ![image](https://user-images.githubusercontent.com/31737046/137977651-e9937003-78d3-4060-9d30-fe96ad5d4a96.png)
 
