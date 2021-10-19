@@ -15,4 +15,4 @@
 | donna          | 1Donna       | ssh     | 10.0.5.20 | 5-2 |
 | root           | pippintook   | mw_db   | 10.0.5.25 | 7-1 |
 | peregrin.took  | pippintook   | ssh     | 10.0.5.25 | 7-1 |
-| Admin          |              | mw      | 10.0.5.25 | 7-1 |
+| Admin          | palentir     | mw      | 10.0.5.25 | 7-1 |
