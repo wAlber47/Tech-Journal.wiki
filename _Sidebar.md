@@ -1,6 +1,6 @@
 ## **Contents**
 * [Capstone](https://github.com/wAlber47/NetFlow-CNCS-Capstone/wiki)
-* [SYS-480](https://github.com/wAlber47/Tech-Journal/wiki/NET480-Advanced-Topics-in-Networking)
+* [NET-480](https://github.com/wAlber47/Tech-Journal/wiki/NET480-Advanced-Topics-in-Networking)
 * [SEC-335](https://github.com/wAlber47/Tech-Journal/wiki/SEC335-Ethical-Hacking-and-Penetration-Testing)
 * [NET-250](https://github.com/wAlber47/Tech-Journal/wiki/NET250-Routing-and-Switching)
 * [SYS-265](https://github.com/wAlber47/Tech-Journal/wiki/SYS265-System-Administration-II)
