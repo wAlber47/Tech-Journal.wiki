@@ -73,4 +73,8 @@
 
 ***
 ### [Milestone #6: PowerCLI and 480utils 🔧](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%236-PowerCLI-and-480utils)
-* test
+* [Installing and Configuring Visual Studio](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%236-PowerCLI-and-480utils#installing-and-configurating-visual-studio)
+* [480utils Script](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%236-PowerCLI-and-480utils#480utils-script)
+
+#### [Video Link](
+#### [Daily Work Journal](
