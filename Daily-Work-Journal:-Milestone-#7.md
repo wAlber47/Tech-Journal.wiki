@@ -1,7 +1,7 @@
 **This page will serve as a chronological diary of events that indicate what was accomplished each day.**
 
 ### 10/20/2021
-* Worked on the Script. Finished up both the script and the documentation. Recorded the video once everything was complete.
+* Worked on the Script. "Finished" up the script, as well as completed the documentation. Recorded the video once everything was complete.
 
 ### 10/17/2012
 * Worked on the Script.
