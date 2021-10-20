@@ -14,4 +14,4 @@ For the final part, which is to **install PowerShell**,  go to **File** -> **Pre
 ## 480utils Script
 The goal for this assignment is to write a Powershell script that prompts a user for all parameters required to create a linked clone. We've done this manually in past labs, so creating the script version of this shouldn't be too hard, however due to my lack of knowledge in this error it will take some trial and error.
 
-#### [Here is where the script can be found within my GitHub.](
+#### [Here is where the script can be found within my GitHub.](https://github.com/wAlber47/Tech-Journal/blob/master/net480/480utils.ps1)
