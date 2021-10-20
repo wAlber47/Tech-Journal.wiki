@@ -77,4 +77,4 @@
 * [480utils Script](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%236-PowerCLI-and-480utils#480utils-script)
 
 #### [Video Link](
-#### [Daily Work Journal](https://github.com/wAlber47/Tech-Journal/wiki/Daily-Work-Journal:-Milestone-%237)
+#### [Daily Work Journal](https://github.com/wAlber47/Tech-Journal/wiki/Daily-Work-Journal:-Milestone-%236)
