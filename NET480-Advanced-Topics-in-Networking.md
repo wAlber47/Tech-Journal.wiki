@@ -44,7 +44,7 @@
     * [vSphere Licensing](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%234:-vCenter-AD-Integration,-PowerCLI-and-Linked-Clones#vsphere)
 * [CentOS 7 Base Image](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%234:-vCenter-AD-Integration,-PowerCLI-and-Linked-Clones#centos-7-base-image)
 * [Powershell & PowerCLI](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%234:-vCenter-AD-Integration,-PowerCLI-and-Linked-Clones#powershell--powercli)
-* [Creating Linked Clones](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%234:-vCenter-AD-Integration,-PowerCLI-and-Linked-Clones#powershell--powercli)
+* [Creating Linked Clones](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%234:-vCenter-AD-Integration,-PowerCLI-and-Linked-Clones#creating-linked-clones)
 
 #### [Video Link](https://streamable.com/ttomir)
 #### [Daily Work Journal](https://github.com/wAlber47/Tech-Journal/wiki/Daily-Work-Journal:-Milestone-%234)
@@ -59,9 +59,6 @@
     * [Adding DNS Records](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%235:-Fog#adding-dns-records)
     * [Second Disk Configuration](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%235:-Fog#second-disk-configuration)
 * [Installing Fog](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%235:-Fog#second-disk-configuration)
-    * [Setting Firewall Rules](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%235:-Fog#setting-firewall-rules)
-    * [Permissions Configuration](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%235:-Fog#setting-firewall-rules)
-    * [Setting DHCP Options](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%235:-Fog#setting-dhcp-options)
 * [Fog Capture and Deploy](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%235:-Fog#fog-capture-and-deploy)
     * [Extracting Base Image](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%235:-Fog#extracting-base-image)
     * [Setting Capture Target](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%235:-Fog#setting-capture-target)
