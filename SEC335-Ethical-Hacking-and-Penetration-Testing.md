@@ -50,7 +50,13 @@
     * [Accessing Pippin](https://github.com/wAlber47/Tech-Journal/wiki/Module-%237-Journal-Entries#accessing-pippin)
     * [Elevating to Root](https://github.com/wAlber47/Tech-Journal/wiki/Module-%237-Journal-Entries#elevating-to-root)
 
-## Module #8: 
+## Module #8: Reverse Shells 🐚 
+* [Journal Entry](https://github.com/wAlber47/Tech-Journal/wiki/Module-%238-Journal-Entries)
+    * [Weevely](https://github.com/wAlber47/Tech-Journal/wiki/Module-%238-Journal-Entries#weevely)
+    * [Connecting with NetCat](https://github.com/wAlber47/Tech-Journal/wiki/Module-%238-Journal-Entries#connecting-with-netcat)
+    * [Attacking Pippin](https://github.com/wAlber47/Tech-Journal/wiki/Module-%238-Journal-Entries#attacking-pippin)
+    * [Powershell Reverse Shell](https://github.com/wAlber47/Tech-Journal/wiki/Module-%238-Journal-Entries#windows-powershell-reverse-shell)
+    * [Python Reverse Shell](https://github.com/wAlber47/Tech-Journal/wiki/Module-%238-Journal-Entries#python-reverse-shell)
 
 #### [Reflection 🤔 ](https://github.com/wAlber47/Tech-Journal/wiki/Reflections)
 #### [Loot 🥇](https://github.com/wAlber47/Tech-Journal/wiki/Loot)
