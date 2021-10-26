@@ -8,7 +8,6 @@
 * `<up-arrow>` - displays last entered commands
 * `?` - shows all the options that can be used in the current mode
 * `<tab>` - autocomplete 
-* `
 * `copy running-config startup-config` **or** `copy run start` - saves running configuration
 * `show mac address-table`
 * `enable secret <password>` - sets a required password when going into priviledged mode
