@@ -50,6 +50,8 @@
     * [Accessing Pippin](https://github.com/wAlber47/Tech-Journal/wiki/Module-%237-Journal-Entries#accessing-pippin)
     * [Elevating to Root](https://github.com/wAlber47/Tech-Journal/wiki/Module-%237-Journal-Entries#elevating-to-root)
 
+## Module #8: 
+
 #### [Reflection 🤔 ](https://github.com/wAlber47/Tech-Journal/wiki/Reflections)
 #### [Loot 🥇](https://github.com/wAlber47/Tech-Journal/wiki/Loot)
 
