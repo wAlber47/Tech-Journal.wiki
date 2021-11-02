@@ -72,6 +72,12 @@
 ### [Milestone #6: PowerCLI and 480utils 🔧](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%236-PowerCLI-and-480utils)
 * [Installing and Configuring Visual Studio](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%236-PowerCLI-and-480utils#installing-and-configurating-visual-studio)
 * [480utils Script](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%236-PowerCLI-and-480utils#480utils-script)
-
 #### [Video Link](https://streamable.com/5gmtqm)
 #### [Daily Work Journal](https://github.com/wAlber47/Tech-Journal/wiki/Daily-Work-Journal:-Milestone-%236)
+
+***
+### [Milestone #7: Blue Network 🟦](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%237:-Blue-Network)
+* [Blue4 Networking](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%237:-Blue-Network#blue4-networking)
+* [Installing Ansible](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%237:-Blue-Network#installing-ansible)
+#### [Video Link](
+#### [Daily Work Journal](https://github.com/wAlber47/Tech-Journal/wiki/Daily-Work-Journal:-Milestone-%237)
