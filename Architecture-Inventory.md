@@ -9,4 +9,5 @@
 | fog | 480-WAN | 10.0.17.5 | [Link to Guide](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%235:-Fog) | n/a |
 | xubuntu-deploy | 480-WAN | DHCP | [Link to Guide](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%235:-Fog#extracting-base-image) | n/a |
 | wks1 | 480-WAN | DHCP | n/a | n/a |
+| blue4 | 480-WAN<br>blue4 | 10.0.17.200<br>10.0.5.2 | [Link to Guide](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%237:-Blue-Network#blue4-networking) | Multiple Network Adapters |
 
