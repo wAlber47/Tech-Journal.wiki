@@ -58,6 +58,11 @@
     * [Powershell Reverse Shell](https://github.com/wAlber47/Tech-Journal/wiki/Module-%238-Journal-Entries#windows-powershell-reverse-shell)
     * [Python Reverse Shell](https://github.com/wAlber47/Tech-Journal/wiki/Module-%238-Journal-Entries#python-reverse-shell)
 
+## Module #9: SQL Injection 💉
+* [Journal Entry](https://github.com/wAlber47/Tech-Journal/wiki/Module-%239-Journal-Entries)
+    * [SQLi Review](https://github.com/wAlber47/Tech-Journal/wiki/Module-%239-Journal-Entries#sqli-review)
+    * [Exploiting Gloin](https://github.com/wAlber47/Tech-Journal/wiki/Module-%239-Journal-Entries#exploiting-gloin)
+
 #### [Reflection 🤔 ](https://github.com/wAlber47/Tech-Journal/wiki/Reflections)
 #### [Loot 🥇](https://github.com/wAlber47/Tech-Journal/wiki/Loot)
 
