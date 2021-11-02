@@ -79,5 +79,5 @@
 ### [Milestone #7: Blue Network 🟦](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%237:-Blue-Network)
 * [Blue4 Networking](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%237:-Blue-Network#blue4-networking)
 * [Installing Ansible](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%237:-Blue-Network#installing-ansible)
-#### [Video Link](
+#### [Video Link](https://streamable.com/t5vqit)
 #### [Daily Work Journal](https://github.com/wAlber47/Tech-Journal/wiki/Daily-Work-Journal:-Milestone-%237)
