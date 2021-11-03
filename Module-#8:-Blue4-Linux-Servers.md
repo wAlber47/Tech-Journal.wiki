@@ -16,6 +16,6 @@ Once the systems were initially created, the following files were created on `xu
 * [CentOS Inventory](https://github.com/wAlber47/Tech-Journal/blob/master/net480/ansible/inventories/linux.yaml)
 * [Jinja Network File](https://github.com/wAlber47/Tech-Journal/blob/master/net480/ansible/files/ifcfg.j2)
 
-These were then run with Ansible to configure the machines for the Blue4 environment. Using the SSH key we generated in the CentOS Inventory file, we can now SSH without a password and elevate to root on all three of these machines.
+These were then run with Ansible to configure the machines for the Blue4 environment. Using the SSH key we generated in the CentOS Inventory file, (`ssh-keygen -t rsa -P <password>`), we can now SSH without a password and elevate to root on all three of these machines.
 
 ## Deploying Ubuntu Systems
