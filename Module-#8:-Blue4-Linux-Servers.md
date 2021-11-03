@@ -6,4 +6,16 @@ For the Linux servers that we will host the later on the lab, we need to have `b
 1. `commit`
 1. `save`
 
-As for configuring DHCP on VyOS, it could easily be done directly on the machine, but we will deploy it using [this playbook] and this [inventory file].
+As for configuring DHCP on VyOS, it could easily be done directly on the machine, but we will deploy it using [this playbook](https://github.com/wAlber47/Tech-Journal/blob/master/net480/ansible/vyos-blue.yaml) and this [inventory file](https://github.com/wAlber47/Tech-Journal/blob/master/net480/ansible/inventories/vyos2.yaml).
+
+## Deploying CentOS Systems
+Utilizing our `480utils.ps1` script, I created three CentOS linked clones and placed them on the BLUE network. 
+
+Once the systems were initially created, the following files were created on `xubuntu-wan`:
+* [CentOS Playbook](https://github.com/wAlber47/Tech-Journal/blob/master/net480/ansible/centos-playbook.yaml)
+* [CentOS Inventory](https://github.com/wAlber47/Tech-Journal/blob/master/net480/ansible/inventories/linux.yaml)
+* [Jinja Network File](https://github.com/wAlber47/Tech-Journal/blob/master/net480/ansible/files/ifcfg.j2)
+
+These were then run with Ansible to configure the machines for the Blue4 environment. Using the SSH key we generated in the CentOS Inventory file, we can now SSH without a password and elevate to root on all three of these machines.
+
+## Deploying Ubuntu Systems
