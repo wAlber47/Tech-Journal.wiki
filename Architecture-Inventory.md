@@ -10,4 +10,8 @@
 | xubuntu-deploy | 480-WAN | DHCP | [Link to Guide](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%235:-Fog#extracting-base-image) | n/a |
 | wks1 | 480-WAN | DHCP | n/a | n/a |
 | blue4 | 480-WAN<br>blue4 | 10.0.17.200<br>10.0.5.2 | [Link to Guide](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%237:-Blue-Network#blue4-networking) | Multiple Network Adapters |
-
+| centos-1 | blue4 | 10.0.5.10 | n/a | n/a |
+| centos-2 | blue4 | 10.0.5.11 | n/a | n/a |
+| centos-3 | blue4 | 10.0.5.12 | n/a | n/a |
+| ubuntu-1 | blue4 | 10.0.5.13 | n/a | n/a |
+| ubuntu-2 | blue4 | 10.0.5.14 | n/a | n/a |
