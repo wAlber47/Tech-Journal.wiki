@@ -13,9 +13,21 @@ Utilizing our `480utils.ps1` script, I created three CentOS linked clones and pl
 
 Once the systems were initially created, the following files were created on `xubuntu-wan`:
 * [CentOS Playbook](https://github.com/wAlber47/Tech-Journal/blob/master/net480/ansible/centos-playbook.yaml)
-* [CentOS Inventory](https://github.com/wAlber47/Tech-Journal/blob/master/net480/ansible/inventories/linux.yaml)
+* [Inventory](https://github.com/wAlber47/Tech-Journal/blob/master/net480/ansible/inventories/linux.yaml)
 * [Jinja Network File](https://github.com/wAlber47/Tech-Journal/blob/master/net480/ansible/files/ifcfg.j2)
 
 These were then run with Ansible to configure the machines for the Blue4 environment. Using the SSH key we generated in the CentOS Inventory file, (`ssh-keygen -t rsa -P <password>`), we can now SSH without a password and elevate to root on all three of these machines.
 
 ## Deploying Ubuntu Systems
+Before ansibilizing the Ubuntu servers, we first have to create a baseline for them so that we can deploy two new Virtual Machines. 
+
+I grabbed the ISO from the share and created a baseline VM using the [script](https://raw.githubusercontent.com/gmcyber/480share/master/ubuntu-server-sealer.sh) provided. When setting the baseline, this also needs to be changed in `/etc/cloud/cloud.cfg` so that the Virtual Machines remember their hostname.
+
+![image](https://user-images.githubusercontent.com/31737046/140090710-598d09f0-208f-4f69-a3ef-867f45565380.png)
+
+From there, it was time to begin deploying the servers using Ansible. Using the files provided in the last section, I created modified Ansible files for these Ubuntu machines:
+* [Ubuntu Playbook](https://github.com/wAlber47/Tech-Journal/blob/master/net480/ansible/ubuntu-playbook.yaml)
+* [Inventory](https://github.com/wAlber47/Tech-Journal/blob/master/net480/ansible/inventories/linux.yaml)
+* [Netplan Jinja](https://github.com/wAlber47/Tech-Journal/blob/master/net480/ansible/files/netplan.j2)
+
+Once those files are in place, and the IP Addressing is correct, you can run `ansible-playbook -i inventories/ubuntu.yaml --ask-pass ubuntu-playbook.yml -K`. This will configure the Ubuntu machines just like we configured the CentOS machines. 
