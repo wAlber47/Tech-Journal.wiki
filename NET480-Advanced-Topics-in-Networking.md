@@ -81,3 +81,11 @@
 * [Installing Ansible](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%237:-Blue-Network#installing-ansible)
 #### [Video Link](https://streamable.com/t5vqit)
 #### [Daily Work Journal](https://github.com/wAlber47/Tech-Journal/wiki/Daily-Work-Journal:-Milestone-%237)
+
+***
+### [Milestone #8: Blue4 Linux Servers 🟦](https://github.com/wAlber47/Tech-Journal/wiki/Module-%238:-Blue4-Linux-Servers)
+* [Configuring DHCP on VyOS](https://github.com/wAlber47/Tech-Journal/wiki/Module-%238:-Blue4-Linux-Servers#configuring-dhcp-on-vyos)
+* [Deploying CentOS Systems](https://github.com/wAlber47/Tech-Journal/wiki/Module-%238:-Blue4-Linux-Servers#deploying-centos-systems)
+* [Deploying Ubuntu Systems](https://github.com/wAlber47/Tech-Journal/wiki/Module-%238:-Blue4-Linux-Servers#deploying-ubuntu-systems)
+#### [Video Link](
+#### [Daily Work Journal](https://github.com/wAlber47/Tech-Journal/wiki/Daily-Work-Journal:-Milestone-%238)
