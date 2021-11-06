@@ -5,13 +5,17 @@
 * `enable` - logs into enable mode
 * `configure terminal` - logs into configuration mode
 * `exit` - drops down one level
+* `no` - usually used to reverse an action, eg `no shutdown`
 * `<up-arrow>` - displays last entered commands
 * `?` - shows all the options that can be used in the current mode
 * `<tab>` - autocomplete 
+* `interface <name>` - enters the configuration of that interface
+* `interface range <range>` - enters the configuration of a range of interfaces
 * `copy running-config startup-config` **or** `copy run start` - saves running configuration
 * `show mac address-table`
 * `enable secret <password>` - sets a required password when going into priviledged mode
 * `show int <interface>` - can be used to display the MAC address of the specified virtual interface.
+* `shutdown` - disables ports from being used, shuts them down, can be done on a range of ports.
 
 #### Setting Management IP Address
 1. `switch(config)# interface vlan1`
@@ -58,6 +62,33 @@ switch:
 1. We can now overwrite current unknown passwords using:
     * `enable secret <password>` for existing secret password
     * `line con 0` + `password <password>` for existing console password
+
+#### VLAN Configuration
+* `vlan <number>` - sets the VLAN number
+* `(config-vlan)# name <name>`
+* `switchport mode access` - sets port to access, used for end device to end device
+* `switchport mode trunk` - sets port to trunk, used for connecting networking devices
+    * `switchport trunk allowed vlan all` - allow all defined vlan on that switch over the trunk
+* `show vlan brief` - shows vlan port assignments
+
+#### VLAN Trunking Protocol
+Switch to switch prots should be set as trunk ports, all else should remain access ports. 
+##### Client
+1. `vtp mode client`
+1. `vtp domain <domain-name>`
+1. `vtp password <password>`
+##### Server
+1. `vtp mode server`
+1. `vtp domain <domain-name>`
+1. `vtp password <password>`
+
+#### Port Security
+1. Enter interface configuration using `interface <name>`
+1. `switchport port-security`
+1. `switchport port-security mac-address sticky`
+1. `switchport mode access`
+1. `switchport port-security maximum 10` - maximum allow MAC addresses
+1. `switchport port-security vio shut` - shuts down the port on violation
 
 ## Spanning Tree Protocol Information
 * `show spanning tree` - show's spanning tree information
