@@ -62,3 +62,5 @@ Quickly I ran into issues with this, but figured it was the script and not the v
 
 ### Mitigations
 As an administrator for Gloin, you would want to serialize the input as much as possible to prevent any SQL injections. Also maybe scrubbing some of the data that appears in the error messages could help deter attackers from gaining information.
+
+##### [Reflection](https://github.com/wAlber47/Tech-Journal/wiki/Reflections)
