@@ -6,8 +6,10 @@
 
 ## Permission Vulnerabilities
 * To find all SUID programs, use:
+
 `find <directory> -perm -u=s -type f 2>/dev/null`
 
 * To find all world writable files/folders, use:
+
 `find /usr -perm -o+w`
 
