@@ -31,6 +31,6 @@
 
 ![image](https://user-images.githubusercontent.com/31737046/140963774-c6c08255-96f6-4d9e-a6ef-01fef2c384e0.png)
 
-#### Possible Vulnerabilities
-* An initial search on [exploit-db.com](https://www.exploit-db.com/) showed no results for an Apache 2.4.41 exploit. 
-* Due to this, the expected vulnerability of this target has to do with misconfigured permissions.
+#### Password Cracking
+After seeing some keywords on the Bio page, I decided to use them to attempt to crack Gandalf's password. Although using RSMangler was the correct idea, the program couldn't produce this password. Using a hint provided, I found that Gandalf's password was **gl@mdr1ng**. This can be used in the future when attempting to exploit the system.
+
