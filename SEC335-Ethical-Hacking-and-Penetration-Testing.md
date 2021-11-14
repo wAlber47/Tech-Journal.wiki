@@ -63,6 +63,9 @@
     * [SQLi Review](https://github.com/wAlber47/Tech-Journal/wiki/Module-%239-Journal-Entries#sqli-review)
     * [Exploiting Gloin](https://github.com/wAlber47/Tech-Journal/wiki/Module-%239-Journal-Entries#exploiting-gloin)
 
+## Module #10: Linux Permissions 📄
+* [Journal Entry](https://github.com/wAlber47/Tech-Journal/wiki/Module-%2310-Journal-Entries)
+
 #### [Reflection 🤔 ](https://github.com/wAlber47/Tech-Journal/wiki/Reflections)
 #### [Loot 🥇](https://github.com/wAlber47/Tech-Journal/wiki/Loot)
 
