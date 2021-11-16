@@ -69,6 +69,12 @@
     * [Permissions Vulnerabilities](https://github.com/wAlber47/Tech-Journal/wiki/Module-%2310-Journal-Entries#permission-vulnerabilities)
     * [Exploiting Nan Curunir](https://github.com/wAlber47/Tech-Journal/wiki/Module-%2310-Journal-Entries#exploiting-nan-curunir)
 
+## Module #11: Metasploit 🤯 
+* [Journal Entry](https://github.com/wAlber47/Tech-Journal/wiki/Module-%2311-Journal-Entries)
+    * [Metasploit Basics](https://github.com/wAlber47/Tech-Journal/wiki/Module-%2311-Journal-Entries#metasploit-basics)
+    * [Exploiting Nan Curunir with Metasploit](https://github.com/wAlber47/Tech-Journal/wiki/Module-%2311-Journal-Entries#exploiting-nan-curunir-with-metasploit)
+
+
 #### [Reflection 🤔 ](https://github.com/wAlber47/Tech-Journal/wiki/Reflections)
 #### [Loot 🥇](https://github.com/wAlber47/Tech-Journal/wiki/Loot)
 
