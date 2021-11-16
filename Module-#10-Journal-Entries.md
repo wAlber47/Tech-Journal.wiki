@@ -65,3 +65,5 @@ From the world writable scan, I found `user-flag.txt`:
 ![image](https://user-images.githubusercontent.com/31737046/141810205-dc1419b0-a806-4c8a-98a3-d788642e9aa5.png)
 
 This made me figure if I found a way to elevate to root then I could do the same thing and find `root-flag.txt`
+
+I was unable to find the “root-flag.txt” for this lab. I tried two different methods that I could think of, and neither of them seemed to work. Firstly, I tried to add an entry to the /etc/passwd file that would add a new root user with a hashed password that I created. Although this did in fact add an account, it didn’t allow me to log in with the remote entry, (very possible that I did something wrong as this seems like the correct method). The second method I tried was to start up a reverse shell using netcat. I could get the connection to go through, but couldn’t get into a shell in any way that I tried.
