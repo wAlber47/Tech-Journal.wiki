@@ -65,6 +65,9 @@
 
 ## Module #10: Linux Permissions 📄
 * [Journal Entry](https://github.com/wAlber47/Tech-Journal/wiki/Module-%2310-Journal-Entries)
+    * [Permissions Reminder](https://github.com/wAlber47/Tech-Journal/wiki/Module-%2310-Journal-Entries#permissions-reminder)
+    * [Permissions Vulnerabilities](https://github.com/wAlber47/Tech-Journal/wiki/Module-%2310-Journal-Entries#permission-vulnerabilities)
+    * [Exploiting Nan Curunir](https://github.com/wAlber47/Tech-Journal/wiki/Module-%2310-Journal-Entries#exploiting-nan-curunir)
 
 #### [Reflection 🤔 ](https://github.com/wAlber47/Tech-Journal/wiki/Reflections)
 #### [Loot 🥇](https://github.com/wAlber47/Tech-Journal/wiki/Loot)
