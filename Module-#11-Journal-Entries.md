@@ -28,4 +28,4 @@ We knew from exploiting Nan Curunir for the first time, that it was vulnerable t
 
 On my own, it took me close to three hours to gain access and elevate to root on Nan Curunir. By utilizing Metasploit, I was able to gain a foothold and elevate to root within 15 minutes.
 
-#### [Short Video Documenting my Interactions with Nan Curunir](
+### [Short Video Documenting my Interactions with Nan Curunir](
