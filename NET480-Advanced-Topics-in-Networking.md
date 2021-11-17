@@ -87,3 +87,10 @@
 * [Deploying Ubuntu Systems](https://github.com/wAlber47/Tech-Journal/wiki/Module-%238:-Blue4-Linux-Servers#deploying-ubuntu-systems)
 #### [Video Link](https://streamable.com/fyrqsn)
 #### [Daily Work Journal](https://github.com/wAlber47/Tech-Journal/wiki/Daily-Work-Journal:-Milestone-%238)
+
+***
+### [Milestone #10: Blue4.Local](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%2310:-Blue4.Local)
+* [Server19 Core Setup](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%2310:-Blue4.Local#server19-core-setup)
+* [Configuration with Ansible](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%2310:-Blue4.Local#configuration-with-ansible)
+#### [Video Link](https://streamable.com/p1629p)
+#### [Daily Work Journal](https://github.com/wAlber47/Tech-Journal/wiki/Daily-Work-Journal:-Milestone-%2310)
