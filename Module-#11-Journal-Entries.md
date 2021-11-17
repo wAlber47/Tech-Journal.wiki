@@ -1,4 +1,7 @@
 ## Metasploit Basics
+The Metasploit Project is a computer security project that provides information about security vulnerabilities and aids in penetration testing. It's used extremely commonly to exploit vulnerable systems. As we saw in the lab, utilizing Metasploit can drastically decrease the time it takes to exploit a vulnerable system.
+
+#### Basic Commands
 * `sudo msfconsole` - launches the metasploit console
 * `use exploit <path-to-exploit>` - specifies an exploit to use
 * `options` - displays the options for a specified exploit
@@ -17,3 +20,12 @@
 
 ## Exploiting Nan Curunir with Metasploit
 Just like last week's lab, we are going after Nan Curunir. However this time we are using Metasploit, which made it much easier. Below, I will go through the steps I took with Metasploit to gain a foothold and elevate to root on the machine. 
+
+#### Finding a Vulnerability
+We knew from exploiting Nan Curunir for the first time, that it was vulnerable to [CVE 2018-12613](https://www.exploit-db.com/exploits/50457). With this knowledge, I began looking online to see what I needed to do within Metasploit to exploit this. 
+
+
+
+On my own, it took me close to three hours to gain access and elevate to root on Nan Curunir. By utilizing Metasploit, I was able to gain a foothold and elevate to root within 15 minutes.
+
+#### [Short Video Documenting my Interactions with Nan Curunir](
