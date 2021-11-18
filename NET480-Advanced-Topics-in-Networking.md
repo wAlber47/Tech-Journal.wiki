@@ -89,8 +89,15 @@
 #### [Daily Work Journal](https://github.com/wAlber47/Tech-Journal/wiki/Daily-Work-Journal:-Milestone-%238)
 
 ***
-### [Milestone #10: Blue4.Local](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%2310:-Blue4.Local)
+### [Milestone #10: Blue4.Local 👪](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%2310:-Blue4.Local)
 * [Server19 Core Setup](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%2310:-Blue4.Local#server19-core-setup)
 * [Configuration with Ansible](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%2310:-Blue4.Local#configuration-with-ansible)
 #### [Video Link](https://streamable.com/p1629p)
 #### [Daily Work Journal](https://github.com/wAlber47/Tech-Journal/wiki/Daily-Work-Journal:-Milestone-%2310)
+
+***
+### [Milestone #11: Domain Provisioning 🥫](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%2311:-Domain-Provisioning)
+* [
+
+#### [Video Link](
+#### [Daily Work Journal](https://github.com/wAlber47/Tech-Journal/wiki/Daily-Work-Journal:-Milestone-%2311)
