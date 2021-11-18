@@ -11,7 +11,7 @@ It is important to know that in order to replicate this, you will need access to
 ## VyOS
 
 
-## CentOS Target
+## CentOS
 
 
 ## VPN Connectivity
