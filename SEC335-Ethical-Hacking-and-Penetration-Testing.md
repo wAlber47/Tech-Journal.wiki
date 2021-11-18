@@ -74,6 +74,14 @@
     * [Metasploit Basics](https://github.com/wAlber47/Tech-Journal/wiki/Module-%2311-Journal-Entries#metasploit-basics)
     * [Exploiting Nan Curunir with Metasploit](https://github.com/wAlber47/Tech-Journal/wiki/Module-%2311-Journal-Entries#exploiting-nan-curunir-with-metasploit)
 
+## Module #12: Home Pentesting Lab 🏠 
+* [Journal Entry](https://github.com/wAlber47/Tech-Journal/wiki/Module-%2312-Journal-Entries)
+    * [VMWare](https://github.com/wAlber47/Tech-Journal/wiki/Module-%2312-Journal-Entries#vmware)
+    * [Kali](https://github.com/wAlber47/Tech-Journal/wiki/Module-%2312-Journal-Entries#kali)
+    * [VyOS](https://github.com/wAlber47/Tech-Journal/wiki/Module-%2312-Journal-Entries#vyos)
+    * [CentOS](https://github.com/wAlber47/Tech-Journal/wiki/Module-%2312-Journal-Entries#centos)
+    * [VPN Connectivity](https://github.com/wAlber47/Tech-Journal/wiki/Module-%2312-Journal-Entries#vpn-connectivity)
+
 
 #### [Reflection 🤔 ](https://github.com/wAlber47/Tech-Journal/wiki/Reflections)
 #### [Loot 🥇](https://github.com/wAlber47/Tech-Journal/wiki/Loot)
