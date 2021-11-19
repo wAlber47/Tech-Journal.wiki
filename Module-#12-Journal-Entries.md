@@ -31,6 +31,7 @@ After this, create these **new VM Networks**:
     * **Uncheck** "Use local DHCP service to distribute IP address to VMs"
 
 After configuring the Virtual Networks, your **Virtual Network Editor** should look like this:
+
 ![image](https://user-images.githubusercontent.com/31737046/142663997-1799426a-7710-414b-9dc8-d5a62b7fc514.png)
 
 Make sure that the **Virtual Machine** default location is set in **Edit** -> **Preferences**. As well setting the **Default Hardware Capability** to one version back, (Workstation 15.x).
