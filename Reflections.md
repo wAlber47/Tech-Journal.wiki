@@ -1,3 +1,5 @@
+**11/18/2021**: Enjoyed setting up these Virtual Machines, nothing was really that tough. It's good to have this for the future.
+***
 **11/17/2021**: Working with Metasploit was something new for me. But after watching Mohammed's video, it was pretty clear how to utilize it at a basic level. I definitely preferred using Metasploit over working with my own exploits. However, I definitely think that without working with my own exploits at first I wouldn't have grasped Metasploit that well. 
 ***
 **11/15/2021**: I spent a lot of time on the lab portion of this module, hence why the report may be a little lacking. Exploiting Nan Curunir wasn't an easy task, and even though I wasn't able to get the root flag I'm still fairly happy with the progress that I did make. With that said, I'm pretty sure that the steps that I was attempting to take were the correct ones, just with most likely a small error that was preventing me from progressing. I did reach out to a classmate to talk things through but didn't gain anything from that conversation in terms of progress.
