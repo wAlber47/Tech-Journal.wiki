@@ -168,7 +168,7 @@ We are creating the clone from a **snapshot** rather than from the state of an e
 
 Open up the **Clone Virtual Machine Wizard** for `centos6.5-base`, and choose **existing snapshot**. It will still be a **linked clone**, and it will be named `cupcake`. Once cloning is **complete**, we can boot the machine and begin configuring the machine.
 
-Go into VyOS and configure the **DHCP Server** with these commands:
+**Go into VyOS** and configure the **DHCP Server** with these commands:
 ```
 # DHCP Configuration for VMnet5
 set service dhcp-server global-parameters 'local-address 10.0.5.2;'
@@ -191,7 +191,7 @@ Run `sudo apt install wireguard` to install the service. Then **navigate** to th
 
 ### Kali Keypair
 To **create a keypair** on Kali, run:
-* `wg genkey | tee privatekey | wg pubkey > publickey`
+ `wg genkey | tee privatekey | wg pubkey > publickey`
 
 ### VyOS Keypair
 To **create a keypair** on VyOS, run:
@@ -213,7 +213,7 @@ exit
 show interfaces wireguard wg0 public-key
 ```
 
-## Kali Configuration
+### Kali wg0 Configuration
 **After creating the peer and getting VyOS's public key create a `wg0.conf` file.** Add this content inside the file:
 ```
 [Interface]
