@@ -228,4 +228,6 @@ Once that **file is created**, run `sudo wg-quick up wg0`.
 
 This should create the wg0 interface and allow you to SSH to Cupcake.
 
+![image](https://user-images.githubusercontent.com/31737046/142685874-3077c133-a623-43de-8bb2-9f79bd9a56e2.png)
+
 **The Penetration Testing Home Range is completely configured. From here we can add more vulnerable machines and continue practicing ethical hacking techniques within a closed environment.**
