@@ -24,7 +24,17 @@ Just like last week's lab, we are going after Nan Curunir. However this time we 
 #### Finding a Vulnerability
 We knew from exploiting Nan Curunir for the first time, that it was vulnerable to [CVE 2018-12613](https://www.exploit-db.com/exploits/50457). With this knowledge, I began looking online to see what I needed to do within Metasploit to exploit this. 
 
+#### Metasploit Vulnerability
+This was the Metasploit exploit package that I chose to use:
+![image](https://user-images.githubusercontent.com/31737046/142642307-c6546321-b4a9-40be-877a-83877f416952.png)
 
+#### Exploit Configurations
+The results of the `options` command after setting all the options.
+![image](https://user-images.githubusercontent.com/31737046/142642043-50ea4700-872f-4fad-88e6-803fb00aee7d.png)
+
+#### Running the Exploit
+After entering all the configuration options in the Metasploit console, we `exploit` the command and begin our shell session with Nan Curunir. Once activated, we elevated to a bash shell using `python -c "import pty; pty.spawn('/bin/bash')"`.
+![image](https://user-images.githubusercontent.com/31737046/142641444-e1dfa022-07d5-4f01-a311-d4af33d05310.png)
 
 On my own, it took me close to three hours to gain access and elevate to root on Nan Curunir. By utilizing Metasploit, I was able to gain a foothold and elevate to root within 15 minutes.
 
