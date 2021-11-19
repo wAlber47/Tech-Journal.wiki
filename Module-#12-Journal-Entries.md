@@ -187,10 +187,13 @@ set service dhcp-server shared-network-name DHCPPOOL subnet 10.0.5.0/24 range PO
 In order to allow **Kali** to talk to the **Cupcake**, we will use Wireguard to configure a VPN.
 
 ### Wireguard Installation
-Run `sudo apt install wireguard` to install the service. Then **navigate** to the `/etc/wireguard` directory. Once in there, run `umask 077` to change the way files are created.
+Run `sudo apt install wireguard` to install the service. 
+
+Then **navigate** to the `/etc/wireguard` directory. Once in there, run `umask 077` to change the way files are created.
 
 ### Kali Keypair
 To **create a keypair** on Kali, run:
+
  `wg genkey | tee privatekey | wg pubkey > publickey`
 
 ### VyOS Keypair
@@ -217,7 +220,7 @@ show interfaces wireguard wg0 public-key
 **After creating the peer and getting VyOS's public key create a `wg0.conf` file.** Add this content inside the file:
 ```
 [Interface]
-PrivateKey = <kaliprivatekey'
+PrivateKey = <kaliprivatekey>
 Address = 10.0.99.100/24
 [Peer]
 PublicKey = <vyospublickey>
