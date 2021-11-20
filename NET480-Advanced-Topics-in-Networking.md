@@ -97,7 +97,9 @@
 
 ***
 ### [Milestone #11: Domain Provisioning 🥫](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%2311:-Domain-Provisioning)
-* [
+* [File Server](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%2311:-Domain-Provisioning#file-server)
+* [WKS01 + WKS02](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%2311:-Domain-Provisioning#wks01--wks02)
+* [windows-software](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%2311:-Domain-Provisioning#windows-software)
 
-#### [Video Link](
+#### [Video Link](https://streamable.com/56jshp)
 #### [Daily Work Journal](https://github.com/wAlber47/Tech-Journal/wiki/Daily-Work-Journal:-Milestone-%2311)
