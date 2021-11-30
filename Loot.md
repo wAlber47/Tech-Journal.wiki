@@ -18,3 +18,4 @@
 | Admin          | palentir     | mw      | 10.0.5.25 | 7-1 |
 | Admin          | pass1234     | ssh     | 10.0.5.25 | 7-1 |
 | gandalf        | gl@mdr1ng    | phpMyAdmin | 10.0.5.32 | 10.2 |
+| samwise        | samwisethebrave | ssh     | 10.0.5.23 | 4.1 |
