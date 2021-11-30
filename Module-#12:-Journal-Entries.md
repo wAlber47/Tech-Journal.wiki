@@ -18,3 +18,12 @@ Once those are set, turn on the Proxy from the Firefox toolbar. After that, navi
 
 ![image](https://user-images.githubusercontent.com/31737046/144080841-d406f444-93a2-4821-addb-0221a581ffff.png)
 
+## Exploiting Rivendell
+TODO - Add information, right now just filling with Pictures
+
+![image](https://user-images.githubusercontent.com/31737046/144081952-b6b17322-e7c9-4c4e-bb4d-0575350e2d98.png)
+
+![image](https://user-images.githubusercontent.com/31737046/144084253-c7f1e851-fbde-4087-bfc9-c23deebdf61f.png)
+
+![image](https://user-images.githubusercontent.com/31737046/144084362-d591b6e1-c86f-420f-a8c5-6b7973e96ff9.png)
+
