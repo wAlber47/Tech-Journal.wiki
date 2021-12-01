@@ -8,6 +8,10 @@ By expanding a password generating script that was found [here](https://dev.to/o
 
 This finished script can be seen [here](https://github.com/wAlber47/Tech-Journal/blob/master/net480/ansible/user-group-provisioning/password-gen.ps1).
 
+Below are the two files that were created by the `password-gen.ps1` script:
+* [Groups](https://github.com/wAlber47/Tech-Journal/blob/master/net480/ansible/user-group-provisioning/groups.csv)
+* [User Accounts](https://github.com/wAlber47/Tech-Journal/blob/master/net480/ansible/user-group-provisioning/accounts.csv)
+
 ## Adding AD Users and Groups with Ansible
 With Ansible, we can leverage the Accounts and Groups files that we just created to add these users to our Blue4 Active Directory server. 
 
