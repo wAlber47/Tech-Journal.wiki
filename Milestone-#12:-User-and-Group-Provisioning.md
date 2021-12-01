@@ -9,11 +9,17 @@ By expanding a password generating script that was found [here](https://dev.to/o
 This finished script can be seen [here](https://github.com/wAlber47/Tech-Journal/blob/master/net480/ansible/user-group-provisioning/password-gen.ps1).
 
 ## Adding AD Users and Groups with Ansible
+With Ansible, we can leverage the Accounts and Groups files that we just created to add these users to our Blue4 Active Directory server. 
 
+All of the Ansible files that we used in this process can be found here:
+* Add files
+
+The command and some of it's output can be seen here:
+🚧 
 
 ## Milestone Deliverables
 * Develop a test data set containing users and groups. ✔️ 
 * Create at least 5 groups and 100 users that span those groups ✔️ 
-* Create a new named domain administrator
+* Create a new named domain administrator 🟨 
 * Add Users to the appropriate Accounts OU
 * Create SMB File shares for each group such that group members have full control over their own share.
