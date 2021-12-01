@@ -8,7 +8,7 @@ By expanding a password generating script that was found [here](https://dev.to/o
 
 This finished script can be seen [here](https://github.com/wAlber47/Tech-Journal/blob/master/net480/ansible/user-group-provisioning/password-gen.ps1).
 
-## Parsing CSV Files with Ansible
+## Adding AD Users and Groups with Ansible
 
 
 ## Milestone Deliverables
