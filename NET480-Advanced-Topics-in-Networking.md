@@ -103,3 +103,10 @@
 
 #### [Video Link](https://streamable.com/56jshp)
 #### [Daily Work Journal](https://github.com/wAlber47/Tech-Journal/wiki/Daily-Work-Journal:-Milestone-%2311)
+
+***
+### [Milestone #12: User and Group Provisioning](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%2312:-User-and-Group-Provisioning)
+* [
+
+#### [Video Link](
+#### [Daily Work Journal](https://github.com/wAlber47/Tech-Journal/wiki/Daily-Work-Journal:-Milestone-%2312)
