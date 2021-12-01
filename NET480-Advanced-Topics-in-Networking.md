@@ -106,7 +106,9 @@
 
 ***
 ### [Milestone #12: User and Group Provisioning](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%2312:-User-and-Group-Provisioning)
-* [
+* [Gathering User Data](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%2312:-User-and-Group-Provisioning#gathering-user-data)
+* [Creating Users and Groups](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%2312:-User-and-Group-Provisioning#creating-users-and-groups)
+* [Parsing CSV Files with Ansible](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%2312:-User-and-Group-Provisioning#parsing-csv-files-with-ansible)
 
 #### [Video Link](
 #### [Daily Work Journal](https://github.com/wAlber47/Tech-Journal/wiki/Daily-Work-Journal:-Milestone-%2312)
