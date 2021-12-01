@@ -2,7 +2,7 @@
 #### [Architecture Inventory](https://github.com/wAlber47/Tech-Journal/wiki/Architecture-Inventory)
 ***
 
-### [Milestone #1: Hypervisor Setup 👷](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%231---Hypervisor-Setup)
+### [Milestone #1: Hypervisor Setup](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%231---Hypervisor-Setup)
 * [EXSi Install](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%231---Hypervisor-Setup#exsi-install)
 * [EXSi Configuration](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%231---Hypervisor-Setup#exsi-configuration)
 * [Uploading Initial ISOs](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%231---Hypervisor-Setup#uploading-initial-isos)
@@ -14,7 +14,7 @@
 
 ***
 
-### [Milestone #2: Active Directory 📁](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%232)
+### [Milestone #2: Active Directory](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%232)
 * [Server 2019 Creation](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%232#server19-creation)
 * [Deploying Active Directory](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%232#deploying-active-directory)
     * [Installing ADDS+DNS](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%232#installing-addsdns-on-powershell)
@@ -26,7 +26,7 @@
 
 *** 
 
-### [Milestone #3: vCenter 🎯](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%233-vCenter)
+### [Milestone #3: vCenter](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%233-vCenter)
 * [Installing VCSA](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%233-vCenter#installing-vcsa)
 * [Creating Datacenters](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%233-vCenter#creating-datacenters)
 * [Adding Hosts](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%233-vCenter#adding-hosts)
@@ -35,7 +35,7 @@
 
 ***
 
-### [Milestone #4: vCenter AD Integration, PowerCLI and Linked Clones 🔋](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%234:-vCenter-AD-Integration,-PowerCLI-and-Linked-Clones)
+### [Milestone #4: vCenter AD Integration, PowerCLI and Linked Clones](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%234:-vCenter-AD-Integration,-PowerCLI-and-Linked-Clones)
 * [Leveraging AD with vSphere](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%234:-vCenter-AD-Integration,-PowerCLI-and-Linked-Clones#leveraging-ad-with-vsphere)
 * [Licensing vCenter & vSphere](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%234:-vCenter-AD-Integration,-PowerCLI-and=-Linked-Clones#licensing-vcenter--vSphere)
     * [vCenter Licensing](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%234:-vCenter-AD-Integration,-PowerCLI-and-Linked-Clones#vcenter-licensing)
@@ -49,7 +49,7 @@
 
 ***
 
-### [Milestone #5: Fog ☁️ ](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%235:-Fog)
+### [Milestone #5: Fog](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%235:-Fog)
 * [Configuring Machine for Fog](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%235:-Fog#configuring-machine-for-fog)
     * [Creating Fog Account](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%235:-Fog#creating-fog-account)
     * [Setting Hostname](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%235:-Fog#setting-hostname)
@@ -67,21 +67,21 @@
 #### [Daily Work Journal](https://github.com/wAlber47/Tech-Journal/wiki/Daily-Work-Journal:-Milestone-%235)
 
 ***
-### [Milestone #6: PowerCLI and 480utils 🔧](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%236-PowerCLI-and-480utils)
+### [Milestone #6: PowerCLI and 480utils](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%236-PowerCLI-and-480utils)
 * [Installing and Configuring Visual Studio](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%236-PowerCLI-and-480utils#installing-and-configurating-visual-studio)
 * [480utils Script](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%236-PowerCLI-and-480utils#480utils-script)
 #### [Video Link](https://streamable.com/5gmtqm)
 #### [Daily Work Journal](https://github.com/wAlber47/Tech-Journal/wiki/Daily-Work-Journal:-Milestone-%236)
 
 ***
-### [Milestone #7: Blue Network 🟦](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%237:-Blue-Network)
+### [Milestone #7: Blue Network](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%237:-Blue-Network)
 * [Blue4 Networking](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%237:-Blue-Network#blue4-networking)
 * [Installing Ansible](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%237:-Blue-Network#installing-ansible)
 #### [Video Link](https://streamable.com/t5vqit)
 #### [Daily Work Journal](https://github.com/wAlber47/Tech-Journal/wiki/Daily-Work-Journal:-Milestone-%237)
 
 ***
-### [Milestone #8: Blue4 Linux Servers 🟦](https://github.com/wAlber47/Tech-Journal/wiki/Module-%238:-Blue4-Linux-Servers)
+### [Milestone #8: Blue4 Linux Servers](https://github.com/wAlber47/Tech-Journal/wiki/Module-%238:-Blue4-Linux-Servers)
 * [Configuring DHCP on VyOS](https://github.com/wAlber47/Tech-Journal/wiki/Module-%238:-Blue4-Linux-Servers#configuring-dhcp-on-vyos)
 * [Deploying CentOS Systems](https://github.com/wAlber47/Tech-Journal/wiki/Module-%238:-Blue4-Linux-Servers#deploying-centos-systems)
 * [Deploying Ubuntu Systems](https://github.com/wAlber47/Tech-Journal/wiki/Module-%238:-Blue4-Linux-Servers#deploying-ubuntu-systems)
@@ -89,14 +89,14 @@
 #### [Daily Work Journal](https://github.com/wAlber47/Tech-Journal/wiki/Daily-Work-Journal:-Milestone-%238)
 
 ***
-### [Milestone #10: Blue4.Local 👪](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%2310:-Blue4.Local)
+### [Milestone #10: Blue4.Local](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%2310:-Blue4.Local)
 * [Server19 Core Setup](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%2310:-Blue4.Local#server19-core-setup)
 * [Configuration with Ansible](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%2310:-Blue4.Local#configuration-with-ansible)
 #### [Video Link](https://streamable.com/p1629p)
 #### [Daily Work Journal](https://github.com/wAlber47/Tech-Journal/wiki/Daily-Work-Journal:-Milestone-%2310)
 
 ***
-### [Milestone #11: Domain Provisioning 🥫](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%2311:-Domain-Provisioning)
+### [Milestone #11: Domain Provisioning](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%2311:-Domain-Provisioning)
 * [File Server](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%2311:-Domain-Provisioning#file-server)
 * [WKS01 + WKS02](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%2311:-Domain-Provisioning#wks01--wks02)
 * [windows-software](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%2311:-Domain-Provisioning#windows-software)
