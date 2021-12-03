@@ -15,15 +15,25 @@ Below are the two files that were created by the `password-gen.ps1` script:
 ## Adding AD Users and Groups with Ansible
 With Ansible, we can leverage the Accounts and Groups files that we just created to add these users to our Blue4 Active Directory server. 
 
-All of the Ansible files that we used in this process can be found here:
-* Add files
+The playbook used to execute this process can be found [here](https://github.com/wAlber47/Tech-Journal/blob/master/net480/ansible/user-group-provisioning/parse_csv.yaml)
 
 The command and some of it's output can be seen here:
-🚧 
 
-## Milestone Deliverables
-* Develop a test data set containing users and groups. ✔️ 
-* Create at least 5 groups and 100 users that span those groups ✔️ 
-* Create a new named domain administrator 🟨 
-* Add Users to the appropriate Accounts OU
-* Create SMB File shares for each group such that group members have full control over their own share.
+![image](https://user-images.githubusercontent.com/31737046/144680842-502a7fab-1713-4edc-90a3-df536f3879da.png)
+
+![image](https://user-images.githubusercontent.com/31737046/144680948-92c2af18-694c-430b-b1fc-f9f2c2540455.png)
+
+![image](https://user-images.githubusercontent.com/31737046/144681718-8238d753-0405-4f4d-839f-155ce513b1e3.png)
+
+By running this playbook, we successfully created **20 Groups** and around **400 Users** on the Blue4 Domain. 
+
+## Creating an SMB File Share
+Here, we used `fs-blue4` to host a File Share Server on the domain. Using Ansible we created a new folder for each group that only members of that group have access to. 
+
+The playbook used to execute this process can be found [here](https://github.com/wAlber47/Tech-Journal/blob/master/net480/ansible/user-group-provisioning/smb-share.yaml)
+
+Below are the outputs of running that playbook: 
+
+![image](https://user-images.githubusercontent.com/31737046/144686268-7415a1b6-5b74-4893-98cd-664e5495d8c1.png)
+
+![image](https://user-images.githubusercontent.com/31737046/144686280-85200b78-07fd-441b-afe2-4187331be233.png)
