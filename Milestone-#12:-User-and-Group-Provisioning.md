@@ -9,13 +9,13 @@ By expanding a password generating script that was found [here](https://dev.to/o
 This finished script can be seen [here](https://github.com/wAlber47/Tech-Journal/blob/master/net480/ansible/user-group-provisioning/password-gen.ps1).
 
 Below are the two files that were created by the `password-gen.ps1` script:
-* [Groups](https://github.com/wAlber47/Tech-Journal/blob/master/net480/ansible/user-group-provisioning/groups.csv)
+* [Groups](https://github.com/wAlber47/Tech-Journal/blob/master/net480/ansible/user-group-provisioning/groups.txt)
 * [User Accounts](https://github.com/wAlber47/Tech-Journal/blob/master/net480/ansible/user-group-provisioning/accounts.csv)
 
 ## Adding AD Users and Groups with Ansible
 With Ansible, we can leverage the Accounts and Groups files that we just created to add these users to our Blue4 Active Directory server. 
 
-The playbook used to execute this process can be found [here](https://github.com/wAlber47/Tech-Journal/blob/master/net480/ansible/user-group-provisioning/parse_csv.yaml)
+The playbook used to execute this process can be found [here](https://github.com/wAlber47/Tech-Journal/blob/master/net480/ansible/user-group-provisioning/parse_csv.yaml).
 
 The command and some of it's output can be seen here:
 
@@ -30,7 +30,7 @@ By running this playbook, we successfully created **20 Groups** and around **400
 ## Creating an SMB File Share
 Here, we used `fs-blue4` to host a File Share Server on the domain. Using Ansible we created a new folder for each group that only members of that group have access to. 
 
-The playbook used to execute this process can be found [here](https://github.com/wAlber47/Tech-Journal/blob/master/net480/ansible/user-group-provisioning/smb-share.yaml)
+The playbook used to execute this process can be found [here](https://github.com/wAlber47/Tech-Journal/blob/master/net480/ansible/user-group-provisioning/smb-share.yaml).
 
 Below are the outputs of running that playbook: 
 
