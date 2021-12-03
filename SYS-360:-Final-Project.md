@@ -33,16 +33,3 @@ After creating the three machines, your **EC2 Instances** page should look like 
 ## Security Groups
 We also created new security groups for this VPC. One for the public subnet that allows for HTTP to Web and SSH to the Jumpbox. The other is for the private subnet that allows for MySQL only from EC2 Web and SSH to the Jumpbox.
 
-#### Public Security Group
-##### Inbound
-![image](https://user-images.githubusercontent.com/31737046/143948832-fb76c03d-d9dd-417c-b1a6-c11d35c59c21.png)
-
-##### Outbound
-![image](https://user-images.githubusercontent.com/31737046/143948856-b662e962-c126-4b3d-9a1b-0ef8a34cd350.png)
-
-#### Private Security Group
-##### Inboud
-![image](https://user-images.githubusercontent.com/31737046/143948972-e04a8e61-fb89-4470-ac3e-5817f58f5962.png)
-
-##### Outbound
-![image](https://user-images.githubusercontent.com/31737046/143949006-df09635b-c9ee-49d9-addd-d453dcccaf73.png)
