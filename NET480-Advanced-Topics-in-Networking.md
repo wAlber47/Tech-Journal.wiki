@@ -110,5 +110,5 @@
 * [Creating Users and Groups](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%2312:-User-and-Group-Provisioning#creating-users-and-groups)
 * [Adding AD Users and Groups with Ansible](https://github.com/wAlber47/Tech-Journal/wiki/Milestone-%2312:-User-and-Group-Provisioning)
 
-#### [Video Link](
+#### [Video Link](https://streamable.com/q0zheg)
 #### [Daily Work Journal](https://github.com/wAlber47/Tech-Journal/wiki/Daily-Work-Journal:-Milestone-%2312)
