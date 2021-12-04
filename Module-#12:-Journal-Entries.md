@@ -19,11 +19,32 @@ Once those are set, turn on the Proxy from the Firefox toolbar. After that, navi
 ![image](https://user-images.githubusercontent.com/31737046/144080841-d406f444-93a2-4821-addb-0221a581ffff.png)
 
 ## Exploiting Rivendell
-TODO - Add information, right now just filling with Pictures
-
+**Just using space to keep track of images:**
+***
+* nslookup
 ![image](https://user-images.githubusercontent.com/31737046/144081952-b6b17322-e7c9-4c4e-bb4d-0575350e2d98.png)
-
+***
+* initial nmap scan
 ![image](https://user-images.githubusercontent.com/31737046/144084253-c7f1e851-fbde-4087-bfc9-c23deebdf61f.png)
-
+***
+* more in depth nmap scan on discovered ports
 ![image](https://user-images.githubusercontent.com/31737046/144084362-d591b6e1-c86f-420f-a8c5-6b7973e96ff9.png)
+***
+* http enumeration
+![image](https://user-images.githubusercontent.com/31737046/144716596-9a25c812-92ab-42dc-8a10-06f38401325c.png)
+***
+* user of interest found
+![image](https://user-images.githubusercontent.com/31737046/144716946-247d3264-6f5d-4623-a03c-844c2f44b717.png)
 
+## Exploiting Prancing Pony
+**Just using space to keep track of images:**
+*** 
+* nslookup
+![image](https://user-images.githubusercontent.com/31737046/144717173-a15320ee-986e-40c3-8a82-5a760ce8b662.png)
+***
+* initial nmap scan
+![image](https://user-images.githubusercontent.com/31737046/144717208-d13d4658-a12a-49bb-b896-a95fd540f639.png)
+***
+* more in depth nmap scan on discovered ports
+![image](https://user-images.githubusercontent.com/31737046/144717262-1998a119-d152-4acd-875d-9f9db30c3add.png)
+***
