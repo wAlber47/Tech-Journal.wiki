@@ -33,7 +33,7 @@ Once those are set, turn on the Proxy from the Firefox toolbar. After that, navi
 * http enumeration
 ![image](https://user-images.githubusercontent.com/31737046/144716596-9a25c812-92ab-42dc-8a10-06f38401325c.png)
 ***
-* user of interest found
+* user of interest found on an address that didn't appear with my http-enum scan
 ![image](https://user-images.githubusercontent.com/31737046/144716946-247d3264-6f5d-4623-a03c-844c2f44b717.png)
 
 ## Exploiting Prancing Pony
