@@ -23,6 +23,8 @@
 1. `switch(config-if)# ip default-gateway <gateway-ip-address>`
 1. `switch(config-if)# no shutdown`
 
+# Tech Journal 3 Starts Here
+
 #### Static Routing
 * `ip route <remote-network-ip> <subnet-mask> <next-hop-ip>`
 
@@ -51,6 +53,25 @@
 * `boot system flash:<name-of-ios-file>`
 
 #### Access Control Lists (ACL)
+**Two Types of ACLs**: 
+* Standard: 
+     * Apply to source IP address or Network Only. 
+     * Work at Layer 3
+
+     * `ip access-list standard <name-of-list>`
+* Extended: 
+     * Apply to source and destination IP address and/or network
+     * Can also create rule for TCP Ports
+     * Work at Layer 3 and 4
+
+     * `ip access-list extended name-of-list` + `permit/deny protocol <source-ip> <wc-mask> <dst-ip> <wc-mask> (port)`
+ 
+* Apply to Interface with `interface fa ...` + `ip access-group <name-of-list> in/out`
+
+#### Basic BGP
+* `router bgp <as-number>`
+* `neighbor <network-relationship-ip> remote-as <as-number>`
+* `network <network-addr> mask <subnet-mask>` - advertise neighbors
 
 #### DHCP Snooping
 * `ip dhcp snooping` - turn on DHCP snooping
@@ -73,6 +94,8 @@ logging on
 ```
 Data should then be populating within the SYSLOG server.
 
+Tech Journal 3 Ends Here
+***
 #### Remote Configuration Options
 * `ip domain-lookup`
 * `ip domain-name <domain>`
