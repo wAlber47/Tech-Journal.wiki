@@ -23,6 +23,56 @@
 1. `switch(config-if)# ip default-gateway <gateway-ip-address>`
 1. `switch(config-if)# no shutdown`
 
+#### Static Routing
+* `ip route <remote-network-ip> <subnet-mask> <next-hop-ip>`
+
+#### Multilayer Switching
+* `ip routing` - enables routing
+* `interface vlan <name>` - creates virtual interfaces
+* `ip route 0.0.0.0 0.0.0.0 <next-hop-ip>` - sets default route on a router
+
+#### DHCP and Routing
+##### Creating a DHCP Pool
+* `ip dhcp pool <name>` - creates DHCP pool
+* `network <network> <subnet>`
+* `default-router <router-address>`
+* `lease 0 4` - sets lease time to 0 days and 4 hours
+##### OSPF Routing
+* `router ospf <number>`
+* Use `network <network-address> <wildcard-subnet> area 0` to tell other routers on OSPF network that this router borders the listed one.  
+
+#### Backing Up/Upgrading Cisco Switches
+* `show flash` - view files stored in the flash
+* `copy flash tftp` - follow prompts to send the file to a server
+* When in ROMMON mode, you can use `?` to view options.
+* After setting the `tftpdnld` variables in ROMMON mode, enter `tftpdnld`
+    * Variables include: IP_ADDRESS, IP_SUBNET_MASK, DEFAULT_GATEWAY, TFTP_SERVER, TFTP_FILE
+* Once the file is copied, we can `reset` and we should be in IOS. 
+* `boot system flash:<name-of-ios-file>`
+
+#### Access Control Lists (ACL)
+
+#### DHCP Snooping
+* `ip dhcp snooping` - turn on DHCP snooping
+* `ip dhcp snooping vlan <name>` - enable's snooping on any VLANs that use DHCP
+* `interface f/a ...` + `ip dhcp snooping trust` - set the interface that faces the DHCP server as Trusted
+
+#### SNMP and SYSLOG
+* `snmp-server community <string> ro`
+* `snmp-server community <string> rw`
+* Utilizing the MIB Browser on the SNMP Management device, we can browse through the tree in order to find the setting that we want, then use GET/SET in order to view/modify that setting.
+##### Configuring SYSLOG
+```
+no logging console
+service timestamps log datetime msec
+service timestamps debug datetime msec
+logging userinfo
+logging trap debugging
+logging <ip-address-server>
+logging on
+```
+Data should then be populating within the SYSLOG server.
+
 #### Remote Configuration Options
 * `ip domain-lookup`
 * `ip domain-name <domain>`
