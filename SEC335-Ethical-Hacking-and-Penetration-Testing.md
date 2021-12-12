@@ -84,7 +84,10 @@
 
 ## Module #12: Final Penetration Testing Report
 * [Journal Entry](https://github.com/wAlber47/Tech-Journal/wiki/Module-%2312:-Journal-Entries)
-    * [todo
+    * [Simple SSH Port Forwarding](https://github.com/wAlber47/Tech-Journal/wiki/Module-%2312:-Journal-Entries)
+    * [Pivoting with AWS](https://github.com/wAlber47/Tech-Journal/wiki/Module-%2312:-Journal-Entries#pivoting-with-aws)
+    * [Exploiting Rivendell](https://github.com/wAlber47/Tech-Journal/wiki/Module-%2312:-Journal-Entries#exploiting-rivendell)
+    * [Exploiting Prancing Pony](https://github.com/wAlber47/Tech-Journal/wiki/Module-%2312:-Journal-Entries#exploiting-prancing-pony)
 
 #### [Reflection 🤔 ](https://github.com/wAlber47/Tech-Journal/wiki/Reflections)
 #### [Loot 🥇](https://github.com/wAlber47/Tech-Journal/wiki/Loot)
