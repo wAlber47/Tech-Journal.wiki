@@ -19,3 +19,5 @@
 | Admin          | pass1234     | ssh     | 10.0.5.25 | 7-1 |
 | gandalf        | gl@mdr1ng    | phpMyAdmin | 10.0.5.32 | 10.2 |
 | samwise        | samwisethebrave | ssh     | 10.0.5.23 | 4.1 |
+| gandalf        | gl@mdr1ng       | ssh     | 10.0.5.26 (prancingpony) | final |
+| boromir        | boromir2112     | ssh     | 10.0.5.51 (boromir) | final |
